@@ -30,11 +30,11 @@ Minor defects are included in the confirmed counts. Reports preserve the limits 
 Every pull request I opened on someone else's research code, rendered from the GitHub API by `tools/render_prs.py` and refreshed daily. Bug fixes were confirmed by a referee from a different model family, with a test that fails before the fix; speedups were checked for identical outputs. "Replies" counts maintainers' comments and reviews, not bots.
 
 <!-- auto:prs -->
-231 PRs to 63 repositories: 35 merged, 175 open, 21 closed.
+231 PRs to 63 repositories: 41 merged, 167 open, 23 closed.
 
 ### Biology
 
-104 PRs to 34 repositories: 15 merged, 86 open, 3 closed.
+104 PRs to 34 repositories: 15 merged, 84 open, 5 closed.
 
 | Repo | PR | Type | What it does | Status |
 | --- | --- | --- | --- | --- |
@@ -133,8 +133,8 @@ Every pull request I opened on someone else's research code, rendered from the G
 | [snap-stanford/Biomni](https://github.com/snap-stanford/Biomni) | [#378](https://github.com/snap-stanford/Biomni/pull/378) | bug fix | database REST helper: timeouts and bounded GET retries | open |
 | [synthesizebio/pysynthbio](https://github.com/synthesizebio/pysynthbio) | [#77](https://github.com/synthesizebio/pysynthbio/pull/77) | bug fix | `predict_query` no longer writes its options into the caller's query dict | open |
 | [tskit-dev/msprime](https://github.com/tskit-dev/msprime) | [#2554](https://github.com/tskit-dev/msprime/pull/2554) | bug fix | Record SLiM mutation model parameters before simulation | closed |
-| [tskit-dev/msprime](https://github.com/tskit-dev/msprime) | [#2555](https://github.com/tskit-dev/msprime/pull/2555) | bug fix | Preserve initial tables when adding populations | open |
-| [tskit-dev/msprime](https://github.com/tskit-dev/msprime) | [#2556](https://github.com/tskit-dev/msprime/pull/2556) | bug fix | Preserve population IDs in ancestry provenance | open |
+| [tskit-dev/msprime](https://github.com/tskit-dev/msprime) | [#2555](https://github.com/tskit-dev/msprime/pull/2555) | bug fix | Preserve initial tables when adding populations | closed |
+| [tskit-dev/msprime](https://github.com/tskit-dev/msprime) | [#2556](https://github.com/tskit-dev/msprime/pull/2556) | bug fix | Preserve population IDs in ancestry provenance | closed |
 | [tskit-dev/tskit](https://github.com/tskit-dev/tskit) | [#3510](https://github.com/tskit-dev/tskit/pull/3510) | bug fix | Stabilize trait correlation across trait scales | closed |
 | [tskit-dev/tskit](https://github.com/tskit-dev/tskit) | [#3511](https://github.com/tskit-dev/tskit/pull/3511) | bug fix | Preserve edge and migration metadata when trimming | merged 2026-11-21 |
 | [tskit-dev/tskit](https://github.com/tskit-dev/tskit) | [#3512](https://github.com/tskit-dev/tskit/pull/3512) | bug fix | Use the converted site mask when validating VCF positions | open, 2 replies |
@@ -145,7 +145,7 @@ Every pull request I opened on someone else's research code, rendered from the G
 
 ### Physics and astronomy
 
-53 PRs to 14 repositories: 12 merged, 36 open, 5 closed.
+53 PRs to 14 repositories: 15 merged, 33 open, 5 closed.
 
 | Repo | PR | Type | What it does | Status |
 | --- | --- | --- | --- | --- |
@@ -157,11 +157,11 @@ Every pull request I opened on someone else's research code, rendered from the G
 | [astropy/astropy](https://github.com/astropy/astropy) | [#20894](https://github.com/astropy/astropy/pull/20894) | bug fix | Fix sigma_clip rejection masks for Quantity input | closed |
 | [astropy/astropy](https://github.com/astropy/astropy) | [#20895](https://github.com/astropy/astropy/pull/20895) | bug fix | Honor zero sigma bounds in SigmaClip | closed |
 | [astropy/astropy](https://github.com/astropy/astropy) | [#20896](https://github.com/astropy/astropy/pull/20896) | bug fix | Fix array indexing of scalar Distribution | closed |
-| [California-Planet-Search/radvel](https://github.com/California-Planet-Search/radvel) | [#464](https://github.com/California-Planet-Search/radvel/pull/464) | bug fix | Preserve the source basis when converting parameters | open |
-| [California-Planet-Search/radvel](https://github.com/California-Planet-Search/radvel) | [#465](https://github.com/California-Planet-Search/radvel/pull/465) | bug fix | Use configured planet letters in dict-based fits | open |
-| [California-Planet-Search/radvel](https://github.com/California-Planet-Search/radvel) | [#466](https://github.com/California-Planet-Search/radvel/pull/466) | bug fix | Keep the optimizer's returned fit parameters | open |
-| [California-Planet-Search/radvel](https://github.com/California-Planet-Search/radvel) | [#467](https://github.com/California-Planet-Search/radvel/pull/467) | bug fix | Honor fixed jitter in information-criterion comparisons | open |
-| [California-Planet-Search/radvel](https://github.com/California-Planet-Search/radvel) | [#468](https://github.com/California-Planet-Search/radvel/pull/468) | bug fix | Sort celerite observation times before initializing the kernel | open |
+| [California-Planet-Search/radvel](https://github.com/California-Planet-Search/radvel) | [#464](https://github.com/California-Planet-Search/radvel/pull/464) | bug fix | Preserve the source basis when converting parameters | merged 2026-11-21 |
+| [California-Planet-Search/radvel](https://github.com/California-Planet-Search/radvel) | [#465](https://github.com/California-Planet-Search/radvel/pull/465) | bug fix | Use configured planet letters in dict-based fits | open, 1 reply |
+| [California-Planet-Search/radvel](https://github.com/California-Planet-Search/radvel) | [#466](https://github.com/California-Planet-Search/radvel/pull/466) | bug fix | Keep the optimizer's returned fit parameters | merged 2026-11-21 |
+| [California-Planet-Search/radvel](https://github.com/California-Planet-Search/radvel) | [#467](https://github.com/California-Planet-Search/radvel/pull/467) | bug fix | Honor fixed jitter in information-criterion comparisons | open, 1 reply |
+| [California-Planet-Search/radvel](https://github.com/California-Planet-Search/radvel) | [#468](https://github.com/California-Planet-Search/radvel/pull/468) | bug fix | Sort celerite observation times before initializing the kernel | merged 2026-11-21 |
 | [dfm/corner.py](https://github.com/dfm/corner.py) | [#355](https://github.com/dfm/corner.py/pull/355) | bug fix | Fix linestyle aliases in overplot_points | open |
 | [dfm/corner.py](https://github.com/dfm/corner.py) | [#356](https://github.com/dfm/corner.py/pull/356) | bug fix | Restore variable selection with ArviZ 1.x | open |
 | [dfm/corner.py](https://github.com/dfm/corner.py) | [#357](https://github.com/dfm/corner.py/pull/357) | bug fix | Align divergence markers with selected coordinates | open |
@@ -239,7 +239,7 @@ Every pull request I opened on someone else's research code, rendered from the G
 
 ### Mathematics
 
-26 PRs to 1 repository: 6 merged, 17 open, 3 closed.
+26 PRs to 1 repository: 9 merged, 14 open, 3 closed.
 
 | Repo | PR | Type | What it does | Status |
 | --- | --- | --- | --- | --- |
@@ -252,14 +252,14 @@ Every pull request I opened on someone else's research code, rendered from the G
 | [teorth/optimizationproblems](https://github.com/teorth/optimizationproblems) | [#294](https://github.com/teorth/optimizationproblems/pull/294) | bug fix | C44: candidate upper bound 1.9916994577* with R4 = 22, R6 <= 107 and R7 <= 227 (unrefereed) | open |
 | [teorth/optimizationproblems](https://github.com/teorth/optimizationproblems) | [#298](https://github.com/teorth/optimizationproblems/pull/298) | bug fix | C86: upper bound 1.8054939963* with a refined rational density (unrefereed; AI-checked, no human review) | open, 2 replies |
 | [teorth/optimizationproblems](https://github.com/teorth/optimizationproblems) | [#299](https://github.com/teorth/optimizationproblems/pull/299) | bug fix | C68: candidate lower bound 0.447* via a contact-row moment lemma (unrefereed) | open, 1 reply |
-| [teorth/optimizationproblems](https://github.com/teorth/optimizationproblems) | [#300](https://github.com/teorth/optimizationproblems/pull/300) | bug fix | C10a: record Heilman-Jones-Malavolta 1.773 and Peng 1.77987164 (not my bounds) | open |
+| [teorth/optimizationproblems](https://github.com/teorth/optimizationproblems) | [#300](https://github.com/teorth/optimizationproblems/pull/300) | bug fix | C10a: record Heilman-Jones-Malavolta 1.773 and Peng 1.77987164 (not my bounds) | merged 2026-11-22 |
 | [teorth/optimizationproblems](https://github.com/teorth/optimizationproblems) | [#301](https://github.com/teorth/optimizationproblems/pull/301) | bug fix | C82: upper bound 0.253091834* with new degree-44 denominators (unrefereed) | closed |
 | [teorth/optimizationproblems](https://github.com/teorth/optimizationproblems) | [#305](https://github.com/teorth/optimizationproblems/pull/305) | bug fix | 42a: upper bound 0.6863607950* on Bakeas's Theorem A (unrefereed) | closed |
 | [teorth/optimizationproblems](https://github.com/teorth/optimizationproblems) | [#306](https://github.com/teorth/optimizationproblems/pull/306) | bug fix | 91a: lower bound 0.265988* by canonical alignments, forbidden words and Walsh statistics (unrefereed) | open |
 | [teorth/optimizationproblems](https://github.com/teorth/optimizationproblems) | [#307](https://github.com/teorth/optimizationproblems/pull/307) | bug fix | 89b: upper bound 0.001648970526* by a binary Cayley step graphon (unrefereed) | open, 1 reply |
 | [teorth/optimizationproblems](https://github.com/teorth/optimizationproblems) | [#308](https://github.com/teorth/optimizationproblems/pull/308) | bug fix | 89c: lower bound 0.000033123924116* by exact flag-algebra certificates (unrefereed) | open, 1 reply |
 | [teorth/optimizationproblems](https://github.com/teorth/optimizationproblems) | [#310](https://github.com/teorth/optimizationproblems/pull/310) | bug fix | 42a: explicit value 1/2 + 2^-4096* for Biró's strict lower bound (unrefereed) | open, 1 reply |
-| [teorth/optimizationproblems](https://github.com/teorth/optimizationproblems) | [#311](https://github.com/teorth/optimizationproblems/pull/311) | bug fix | C57c: record Wikström's bounds and a candidate unrefereed 0.61230* lower bound | open, 1 reply |
+| [teorth/optimizationproblems](https://github.com/teorth/optimizationproblems) | [#311](https://github.com/teorth/optimizationproblems/pull/311) | bug fix | C57c: record Wikström's bounds and a candidate unrefereed 0.61230* lower bound | merged 2026-11-22 |
 | [teorth/optimizationproblems](https://github.com/teorth/optimizationproblems) | [#317](https://github.com/teorth/optimizationproblems/pull/317) | bug fix | C30: add candidate 10.42* lower bound conditional on Norton v3 (stacked on #313) | open, 2 replies |
 | [teorth/optimizationproblems](https://github.com/teorth/optimizationproblems) | [#321](https://github.com/teorth/optimizationproblems/pull/321) | bug fix | C47: record Tomar's bounds and a candidate unrefereed 1.70311* lower bound | open, 1 reply |
 | [teorth/optimizationproblems](https://github.com/teorth/optimizationproblems) | [#324](https://github.com/teorth/optimizationproblems/pull/324) | bug fix | C22b: candidate unrefereed upper bound 7.090412* via unequal superhelices | closed |
@@ -267,8 +267,8 @@ Every pull request I opened on someone else's research code, rendered from the G
 | [teorth/optimizationproblems](https://github.com/teorth/optimizationproblems) | [#330](https://github.com/teorth/optimizationproblems/pull/330) | bug fix | C82: candidate upper bound 0.2519696460* from a joint degree-104 certificate built on #280 v3, v4 and v5 (unrefereed) | open, 4 replies |
 | [teorth/optimizationproblems](https://github.com/teorth/optimizationproblems) | [#347](https://github.com/teorth/optimizationproblems/pull/347) | bug fix | C22b: candidate limiting bound 7.087559024* (stacked on #342) | open |
 | [teorth/optimizationproblems](https://github.com/teorth/optimizationproblems) | [#350](https://github.com/teorth/optimizationproblems/pull/350) | bug fix | C47: candidate lower bound 1.7055913150* (stacked on #341) | open, 2 replies |
-| [teorth/optimizationproblems](https://github.com/teorth/optimizationproblems) | [#370](https://github.com/teorth/optimizationproblems/pull/370) | bug fix | 49a: candidate lower bound 1.5678643* from a 252303-set two-pendant block (Koshta's block, 21 sets replaced by 32) | open, 1 reply |
-| [teorth/optimizationproblems](https://github.com/teorth/optimizationproblems) | [#373](https://github.com/teorth/optimizationproblems/pull/373) | bug fix | 8a: C8 = 2/log γ_1, a corollary of OpenAI's 7/8 quasi-Riemann hypothesis | open, 1 reply |
+| [teorth/optimizationproblems](https://github.com/teorth/optimizationproblems) | [#370](https://github.com/teorth/optimizationproblems/pull/370) | bug fix | 49a: candidate lower bound 1.5678643* from a 252303-set two-pendant block (Koshta's block, 21 sets replaced by 32) | open, 2 replies |
+| [teorth/optimizationproblems](https://github.com/teorth/optimizationproblems) | [#373](https://github.com/teorth/optimizationproblems/pull/373) | bug fix | 8a: C8 = 2/log γ_1, a corollary of OpenAI's 7/8 quasi-Riemann hypothesis | merged 2026-11-22 |
 
 ### General tools
 
