@@ -30,11 +30,11 @@ Minor defects are included in the confirmed counts. Reports preserve the limits 
 Every pull request I opened on someone else's research code, rendered from the GitHub API by `tools/render_prs.py` and refreshed daily. Bug fixes were confirmed by a referee from a different model family, with a test that fails before the fix; speedups were checked for identical outputs. "Replies" counts maintainers' comments and reviews, not bots.
 
 <!-- auto:prs -->
-231 PRs to 63 repositories: 48 merged, 160 open, 23 closed.
+231 PRs to 63 repositories: 54 merged, 150 open, 27 closed.
 
 ### Biology
 
-104 PRs to 34 repositories: 18 merged, 81 open, 5 closed.
+104 PRs to 34 repositories: 19 merged, 80 open, 5 closed.
 
 | Repo | PR | Type | What it does | Status |
 | --- | --- | --- | --- | --- |
@@ -50,7 +50,7 @@ Every pull request I opened on someone else's research code, rendered from the G
 | [ArcInstitute/cell-eval](https://github.com/ArcInstitute/cell-eval) | [#250](https://github.com/ArcInstitute/cell-eval/pull/250) | speedup | sparse pseudobulk and centroids without densifying (3x faster, 4.8x less memory) | open |
 | [ArcInstitute/evo2](https://github.com/ArcInstitute/evo2) | [#236](https://github.com/ArcInstitute/evo2/pull/236) | bug fix | An interrupted shard merge no longer leaves a truncated checkpoint that later loads accept | open |
 | [ArcInstitute/state](https://github.com/ArcInstitute/state) | [#283](https://github.com/ArcInstitute/state/pull/283) | bug fix | Gene mapping uses the detected gene-name column, so genes named only there aren't dropped | open |
-| [bioio-devs/bioio](https://github.com/bioio-devs/bioio) | [#236](https://github.com/bioio-devs/bioio/pull/236) | bug fix | bugfix/preserve-xarray-metadata | open |
+| [bioio-devs/bioio](https://github.com/bioio-devs/bioio) | [#236](https://github.com/bioio-devs/bioio/pull/236) | bug fix | bugfix/preserve-xarray-metadata | open, 1 reply |
 | [biotite-dev/biotite](https://github.com/biotite-dev/biotite) | [#1037](https://github.com/biotite-dev/biotite/pull/1037) | bug fix | Fix `check_in_box()` returning atoms inside the box | open |
 | [biotite-dev/biotite](https://github.com/biotite-dev/biotite) | [#1038](https://github.com/biotite-dev/biotite/pull/1038) | bug fix | Reject GRO stacks with unequal model lengths | open |
 | [biotite-dev/biotite](https://github.com/biotite-dev/biotite) | [#1039](https://github.com/biotite-dev/biotite/pull/1039) | bug fix | Fix GFF annotation grouping for discontinuous features | open |
@@ -96,7 +96,7 @@ Every pull request I opened on someone else's research code, rendered from the G
 | [MultiQC/MultiQC](https://github.com/MultiQC/MultiQC) | [#3738](https://github.com/MultiQC/MultiQC/pull/3738) | bug fix | Fix grouped sample values in get_general_stats_data | open |
 | [MultiQC/MultiQC](https://github.com/MultiQC/MultiQC) | [#3739](https://github.com/MultiQC/MultiQC/pull/3739) | bug fix | Fix module and data-key selection in get_module_data | open |
 | [MultiQC/MultiQC](https://github.com/MultiQC/MultiQC) | [#3740](https://github.com/MultiQC/MultiQC/pull/3740) | bug fix | Preserve section order when merging parquet reports | open |
-| [nf-core/tools](https://github.com/nf-core/tools) | [#4619](https://github.com/nf-core/tools/pull/4619) | bug fix | create-params-file includes parameters defined at the schema's top level | open, 6 replies |
+| [nf-core/tools](https://github.com/nf-core/tools) | [#4619](https://github.com/nf-core/tools/pull/4619) | bug fix | create-params-file includes parameters defined at the schema's top level | merged 2026-11-24 |
 | [nf-core/tools](https://github.com/nf-core/tools) | [#4620](https://github.com/nf-core/tools/pull/4620) | bug fix | Schema build keeps 0 and 0.0 defaults from the pipeline config | merged 2026-11-18 |
 | [nipy/nibabel](https://github.com/nipy/nibabel) | [#1637](https://github.com/nipy/nibabel/pull/1637) | bug fix | BF: Use output position when slicing frames of an ECAT array proxy | open, 3 replies |
 | [nipy/nibabel](https://github.com/nipy/nibabel) | [#1638](https://github.com/nipy/nibabel/pull/1638) | bug fix | BF: Read AFNI complex sub-bricks as complex64 | merged 2026-11-19 |
@@ -182,7 +182,7 @@ Every pull request I opened on someone else's research code, rendered from the G
 | [LSSTDESC/CCL](https://github.com/LSSTDESC/CCL) | [#1330](https://github.com/LSSTDESC/CCL/pull/1330) | bug fix | Fix comoving volume in curved cosmologies | open |
 | [LSSTDESC/CCL](https://github.com/LSSTDESC/CCL) | [#1331](https://github.com/LSSTDESC/CCL/pull/1331) | bug fix | Include fc_bar in Duffy08 equality and representation | open |
 | [LSSTDESC/CCL](https://github.com/LSSTDESC/CCL) | [#1332](https://github.com/LSSTDESC/CCL/pull/1332) | bug fix | Fix fourth-profile bias in the two-halo trispectrum | open |
-| [openmc-dev/openmc](https://github.com/openmc-dev/openmc) | [#4240](https://github.com/openmc-dev/openmc/pull/4240) | bug fix | Reshape each mesh filter along its expanded axes | open, 1 reply |
+| [openmc-dev/openmc](https://github.com/openmc-dev/openmc) | [#4240](https://github.com/openmc-dev/openmc/pull/4240) | bug fix | Reshape each mesh filter along its expanded axes | open, 2 replies |
 | [openmc-dev/openmc](https://github.com/openmc-dev/openmc) | [#4241](https://github.com/openmc-dev/openmc/pull/4241) | bug fix | Read matrix rotations from mesh filters through the C API | merged 2026-11-19 |
 | [openmc-dev/openmc](https://github.com/openmc-dev/openmc) | [#4242](https://github.com/openmc-dev/openmc/pull/4242) | bug fix | Scale shared mesh sources once when setting total strength | merged 2026-11-19 |
 | [openmc-dev/openmc](https://github.com/openmc-dev/openmc) | [#4243](https://github.com/openmc-dev/openmc/pull/4243) | bug fix | Preserve mesh identity and transformations when comparing filters | merged 2026-11-19 |
@@ -205,7 +205,7 @@ Every pull request I opened on someone else's research code, rendered from the G
 
 ### Materials and chemistry
 
-27 PRs to 7 repositories: 0 merged, 17 open, 10 closed.
+27 PRs to 7 repositories: 2 merged, 11 open, 14 closed.
 
 | Repo | PR | Type | What it does | Status |
 | --- | --- | --- | --- | --- |
@@ -218,12 +218,12 @@ Every pull request I opened on someone else's research code, rendered from the G
 | [materialsproject/pymatgen](https://github.com/materialsproject/pymatgen) | [#4793](https://github.com/materialsproject/pymatgen/pull/4793) | bug fix | Normalize data["volume"] per formula unit in InsertionVoltagePair | closed |
 | [materialsproject/pymatgen](https://github.com/materialsproject/pymatgen) | [#4794](https://github.com/materialsproject/pymatgen/pull/4794) | bug fix | Fix get_dimensionality_cheon modifying the input structure when standardize=False | closed |
 | [materialsproject/pymatgen](https://github.com/materialsproject/pymatgen) | [#4795](https://github.com/materialsproject/pymatgen/pull/4795) | bug fix | Return "intercalated ion" from get_dimensionality_cheon with larger_cell=True | closed |
-| [phonopy/phonopy](https://github.com/phonopy/phonopy) | [#1118](https://github.com/phonopy/phonopy/pull/1118) | bug fix | Fix empty arguments in deprecated option name handling | open, 2 replies |
-| [phonopy/phonopy](https://github.com/phonopy/phonopy) | [#1119](https://github.com/phonopy/phonopy/pull/1119) | bug fix | Fix loading YAML with a NumPy primitive matrix | open |
-| [phonopy/phonopy](https://github.com/phonopy/phonopy) | [#1120](https://github.com/phonopy/phonopy/pull/1120) | bug fix | Preserve symbol distinction when replicating Phonopy | open |
-| [phonopy/phonopy](https://github.com/phonopy/phonopy) | [#1121](https://github.com/phonopy/phonopy/pull/1121) | speedup | Speed up thermal displacements by batching mode populations | open |
+| [phonopy/phonopy](https://github.com/phonopy/phonopy) | [#1118](https://github.com/phonopy/phonopy/pull/1118) | bug fix | Fix empty arguments in deprecated option name handling | closed |
+| [phonopy/phonopy](https://github.com/phonopy/phonopy) | [#1119](https://github.com/phonopy/phonopy/pull/1119) | bug fix | Fix loading YAML with a NumPy primitive matrix | closed |
+| [phonopy/phonopy](https://github.com/phonopy/phonopy) | [#1120](https://github.com/phonopy/phonopy/pull/1120) | bug fix | Preserve symbol distinction when replicating Phonopy | closed |
+| [phonopy/phonopy](https://github.com/phonopy/phonopy) | [#1121](https://github.com/phonopy/phonopy/pull/1121) | speedup | Speed up thermal displacements by batching mode populations | closed |
 | [pybamm-team/PyBaMM](https://github.com/pybamm-team/PyBaMM) | [#6070](https://github.com/pybamm-team/PyBaMM/pull/6070) | bug fix | fix: preserve skip_ok on repeated experiment steps | open |
-| [pybamm-team/PyBaMM](https://github.com/pybamm-team/PyBaMM) | [#6072](https://github.com/pybamm-team/PyBaMM/pull/6072) | bug fix | fix: keep EIS input ordering stable across solves | open, 2 replies |
+| [pybamm-team/PyBaMM](https://github.com/pybamm-team/PyBaMM) | [#6072](https://github.com/pybamm-team/PyBaMM/pull/6072) | bug fix | fix: keep EIS input ordering stable across solves | merged 2026-11-24 |
 | [pybamm-team/PyBaMM](https://github.com/pybamm-team/PyBaMM) | [#6073](https://github.com/pybamm-team/PyBaMM/pull/6073) | bug fix | fix: search experiment tags with string steps | open |
 | [rowansci/openconf](https://github.com/rowansci/openconf) | [#19](https://github.com/rowansci/openconf/pull/19) | bug fix | Heavy-atom RMSD searches symmetry mappings, so symmetric conformers compare as identical | open |
 | [rowansci/openconf](https://github.com/rowansci/openconf) | [#20](https://github.com/rowansci/openconf/pull/20) | bug fix | random_seed=0 gives reproducible conformers instead of an unseeded run | open |
@@ -233,13 +233,13 @@ Every pull request I opened on someone else's research code, rendered from the G
 | [rowansci/steamroll](https://github.com/rowansci/steamroll) | [#8](https://github.com/rowansci/steamroll/pull/8) | bug fix | Transition-metal conversions keep input atom order and supplied coordinates | open |
 | [rowansci/steamroll](https://github.com/rowansci/steamroll) | [#9](https://github.com/rowansci/steamroll/pull/9) | bug fix | to_rdkit: check transition-metal results against the supplied SMILES | open |
 | [spglib/spglib](https://github.com/spglib/spglib) | [#650](https://github.com/spglib/spglib/pull/650) | bug fix | fix: preserve legacy Python error messages | open |
-| [spglib/spglib](https://github.com/spglib/spglib) | [#651](https://github.com/spglib/spglib/pull/651) | bug fix | fix: identify magnetic groups in oblique primitive bases | open |
+| [spglib/spglib](https://github.com/spglib/spglib) | [#651](https://github.com/spglib/spglib/pull/651) | bug fix | fix: identify magnetic groups in oblique primitive bases | open, 4 replies |
 | [spglib/spglib](https://github.com/spglib/spglib) | [#652](https://github.com/spglib/spglib/pull/652) | bug fix | fix(fortran): forward stabilized reciprocal mesh arguments | open |
-| [spglib/spglib](https://github.com/spglib/spglib) | [#653](https://github.com/spglib/spglib/pull/653) | speedup | perf: prune lattice symmetry candidates by axis length | open |
+| [spglib/spglib](https://github.com/spglib/spglib) | [#653](https://github.com/spglib/spglib/pull/653) | speedup | perf: prune lattice symmetry candidates by axis length | merged 2026-11-23 |
 
 ### Mathematics
 
-26 PRs to 1 repository: 9 merged, 14 open, 3 closed.
+26 PRs to 1 repository: 12 merged, 11 open, 3 closed.
 
 | Repo | PR | Type | What it does | Status |
 | --- | --- | --- | --- | --- |
@@ -256,9 +256,9 @@ Every pull request I opened on someone else's research code, rendered from the G
 | [teorth/optimizationproblems](https://github.com/teorth/optimizationproblems) | [#301](https://github.com/teorth/optimizationproblems/pull/301) | bug fix | C82: upper bound 0.253091834* with new degree-44 denominators (unrefereed) | closed |
 | [teorth/optimizationproblems](https://github.com/teorth/optimizationproblems) | [#305](https://github.com/teorth/optimizationproblems/pull/305) | bug fix | 42a: upper bound 0.6863607950* on Bakeas's Theorem A (unrefereed) | closed |
 | [teorth/optimizationproblems](https://github.com/teorth/optimizationproblems) | [#306](https://github.com/teorth/optimizationproblems/pull/306) | bug fix | 91a: lower bound 0.265988* by canonical alignments, forbidden words and Walsh statistics (unrefereed) | open, 1 reply |
-| [teorth/optimizationproblems](https://github.com/teorth/optimizationproblems) | [#307](https://github.com/teorth/optimizationproblems/pull/307) | bug fix | 89b: upper bound 0.001648970526* by a binary Cayley step graphon (unrefereed) | open, 2 replies |
-| [teorth/optimizationproblems](https://github.com/teorth/optimizationproblems) | [#308](https://github.com/teorth/optimizationproblems/pull/308) | bug fix | 89c: lower bound 0.000033123924116* by exact flag-algebra certificates (unrefereed) | open, 2 replies |
-| [teorth/optimizationproblems](https://github.com/teorth/optimizationproblems) | [#310](https://github.com/teorth/optimizationproblems/pull/310) | bug fix | 42a: explicit value 1/2 + 2^-4096* for Biró's strict lower bound (unrefereed) | open, 2 replies |
+| [teorth/optimizationproblems](https://github.com/teorth/optimizationproblems) | [#307](https://github.com/teorth/optimizationproblems/pull/307) | bug fix | 89b: upper bound 0.001648970526* by a binary Cayley step graphon (unrefereed) | merged 2026-11-23 |
+| [teorth/optimizationproblems](https://github.com/teorth/optimizationproblems) | [#308](https://github.com/teorth/optimizationproblems/pull/308) | bug fix | 89c: lower bound 0.000033123924116* by exact flag-algebra certificates (unrefereed) | merged 2026-11-23 |
+| [teorth/optimizationproblems](https://github.com/teorth/optimizationproblems) | [#310](https://github.com/teorth/optimizationproblems/pull/310) | bug fix | 42a: explicit value 1/2 + 2^-4096* for Biró's strict lower bound (unrefereed) | merged 2026-11-23 |
 | [teorth/optimizationproblems](https://github.com/teorth/optimizationproblems) | [#311](https://github.com/teorth/optimizationproblems/pull/311) | bug fix | C57c: record Wikström's bounds and a candidate unrefereed 0.61230* lower bound | merged 2026-11-22 |
 | [teorth/optimizationproblems](https://github.com/teorth/optimizationproblems) | [#317](https://github.com/teorth/optimizationproblems/pull/317) | bug fix | C30: add candidate 10.42* lower bound conditional on Norton v3 (stacked on #313) | open, 3 replies |
 | [teorth/optimizationproblems](https://github.com/teorth/optimizationproblems) | [#321](https://github.com/teorth/optimizationproblems/pull/321) | bug fix | C47: record Tomar's bounds and a candidate unrefereed 1.70311* lower bound | open, 2 replies |
@@ -267,7 +267,7 @@ Every pull request I opened on someone else's research code, rendered from the G
 | [teorth/optimizationproblems](https://github.com/teorth/optimizationproblems) | [#330](https://github.com/teorth/optimizationproblems/pull/330) | bug fix | C82: candidate upper bound 0.2519696460* from a joint degree-104 certificate built on #280 v3, v4 and v5 (unrefereed) | open, 5 replies |
 | [teorth/optimizationproblems](https://github.com/teorth/optimizationproblems) | [#347](https://github.com/teorth/optimizationproblems/pull/347) | bug fix | C22b: candidate limiting bound 7.087559024* (stacked on #342) | open, 1 reply |
 | [teorth/optimizationproblems](https://github.com/teorth/optimizationproblems) | [#350](https://github.com/teorth/optimizationproblems/pull/350) | bug fix | C47: candidate lower bound 1.7055913150* (stacked on #341) | open, 3 replies |
-| [teorth/optimizationproblems](https://github.com/teorth/optimizationproblems) | [#370](https://github.com/teorth/optimizationproblems/pull/370) | bug fix | 49a: candidate lower bound 1.5678643* from a 252303-set two-pendant block (Koshta's block, 21 sets replaced by 32) | open, 3 replies |
+| [teorth/optimizationproblems](https://github.com/teorth/optimizationproblems) | [#370](https://github.com/teorth/optimizationproblems/pull/370) | bug fix | 49a: candidate lower bound 1.5678643* from a 252303-set two-pendant block (Koshta's block, 21 sets replaced by 32) | open, 4 replies |
 | [teorth/optimizationproblems](https://github.com/teorth/optimizationproblems) | [#373](https://github.com/teorth/optimizationproblems/pull/373) | bug fix | 8a: C8 = 2/log γ_1, a corollary of OpenAI's 7/8 quasi-Riemann hypothesis | merged 2026-11-22 |
 
 ### General tools
