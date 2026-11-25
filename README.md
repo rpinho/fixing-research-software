@@ -30,11 +30,11 @@ Minor defects are included in the confirmed counts. Reports preserve the limits 
 Every pull request I opened on someone else's research code, rendered from the GitHub API by `tools/render_prs.py` and refreshed daily. Bug fixes were confirmed by a referee from a different model family, with a test that fails before the fix; speedups were checked for identical outputs. "Replies" counts maintainers' comments and reviews, not bots.
 
 <!-- auto:prs -->
-231 PRs to 63 repositories: 54 merged, 150 open, 27 closed.
+232 PRs to 63 repositories: 59 merged, 144 open, 29 closed.
 
 ### Biology
 
-104 PRs to 34 repositories: 19 merged, 80 open, 5 closed.
+105 PRs to 34 repositories: 21 merged, 79 open, 5 closed.
 
 | Repo | PR | Type | What it does | Status |
 | --- | --- | --- | --- | --- |
@@ -80,7 +80,7 @@ Every pull request I opened on someone else's research code, rendered from the G
 | [latchbio/latch](https://github.com/latchbio/latch) | [#626](https://github.com/latchbio/latch/pull/626) | bug fix | launch: send false Nextflow flags and pick the File/Dir union variant by type | open |
 | [latchbio/latch](https://github.com/latchbio/latch) | [#627](https://github.com/latchbio/latch/pull/627) | bug fix | file_glob: put a slash between remote_directory and the file name | open |
 | [latchbio/scbench](https://github.com/latchbio/scbench) | [#8](https://github.com/latchbio/scbench/pull/8) | bug fix | scbench batch skips evals/manifest.json instead of counting it as a failed eval | open |
-| [levitsky/pyteomics](https://github.com/levitsky/pyteomics) | [#238](https://github.com/levitsky/pyteomics/pull/238) | bug fix | Write MGF retention-time ranges | open |
+| [levitsky/pyteomics](https://github.com/levitsky/pyteomics) | [#238](https://github.com/levitsky/pyteomics/pull/238) | bug fix | Write MGF retention-time ranges | open, 1 reply |
 | [levitsky/pyteomics](https://github.com/levitsky/pyteomics) | [#239](https://github.com/levitsky/pyteomics/pull/239) | bug fix | Apply fixed ProForma modifications at the specified terminus | open |
 | [levitsky/pyteomics](https://github.com/levitsky/pyteomics) | [#240](https://github.com/levitsky/pyteomics/pull/240) | bug fix | Check spectrum IDs in MzMLb membership tests | open |
 | [levitsky/pyteomics](https://github.com/levitsky/pyteomics) | [#241](https://github.com/levitsky/pyteomics/pull/241) | bug fix | Use the charge state passed to ProForma.composition | open |
@@ -111,8 +111,8 @@ Every pull request I opened on someone else's research code, rendered from the G
 | [open2c/cooler](https://github.com/open2c/cooler) | [#546](https://github.com/open2c/cooler/pull/546) | bug fix | Decode contig names in joined pixels | open |
 | [open2c/cooler](https://github.com/open2c/cooler) | [#547](https://github.com/open2c/cooler/pull/547) | speedup | Read the row index for the queried matrix range | open |
 | [pyranges/pyranges0](https://github.com/pyranges/pyranges0) | [#413](https://github.com/pyranges/pyranges0/pull/413) | bug fix | Preserve strandedness after a DataFrame round trip | merged 2026-11-19 |
-| [pyranges/pyranges0](https://github.com/pyranges/pyranges0) | [#414](https://github.com/pyranges/pyranges0/pull/414) | bug fix | Respect as_df and nrows when reading GTF with full=False | open |
-| [pyranges/pyranges1](https://github.com/pyranges/pyranges1) | [#216](https://github.com/pyranges/pyranges1/pull/216) | bug fix | Honor grouping columns in overlap counts | open |
+| [pyranges/pyranges0](https://github.com/pyranges/pyranges0) | [#414](https://github.com/pyranges/pyranges0/pull/414) | bug fix | Respect as_df and nrows when reading GTF with full=False | merged 2026-11-25 |
+| [pyranges/pyranges1](https://github.com/pyranges/pyranges1) | [#216](https://github.com/pyranges/pyranges1/pull/216) | bug fix | Honor grouping columns in overlap counts | merged 2026-11-25 |
 | [pyranges/pyranges1](https://github.com/pyranges/pyranges1) | [#217](https://github.com/pyranges/pyranges1/pull/217) | bug fix | Preserve VCF filter status | open |
 | [pysam-developers/pysam](https://github.com/pysam-developers/pysam) | [#1431](https://github.com/pysam-developers/pysam/pull/1431) | bug fix | Allow VariantRecord POS=0 (start=-1), as used for telomeres | open |
 | [scikit-bio/scikit-bio](https://github.com/scikit-bio/scikit-bio) | [#2676](https://github.com/scikit-bio/scikit-bio/pull/2676) | speedup | PERF: slice positions from stacked bytes in TabularMSA.iter_positions | open |
@@ -141,11 +141,12 @@ Every pull request I opened on someone else's research code, rendered from the G
 | [tskit-dev/tskit](https://github.com/tskit-dev/tskit) | [#3513](https://github.com/tskit-dev/tskit/pull/3513) | speedup | Avoid per-site copies when writing VCF | closed |
 | [tskit-dev/tskit](https://github.com/tskit-dev/tskit) | [#3514](https://github.com/tskit-dev/tskit/pull/3514) | bug fix | Apply NEXUS node labels to alignment rows | merged 2026-11-19 |
 | [laminlabs/readfcs](https://github.com/laminlabs/readfcs) | [#50](https://github.com/laminlabs/readfcs/pull/50) | bug fix | Read FCS files that have channel names but no marker names ($PnS) | open |
-| [pymzml/pymzML](https://github.com/pymzml/pymzML) | [#420](https://github.com/pymzml/pymzML/pull/420) | bug fix | Iterating a Reader after run[id] no longer raises ParseError | open |
+| [pymzml/pymzML](https://github.com/pymzml/pymzML) | [#420](https://github.com/pymzml/pymzML/pull/420) | bug fix | Iterating a Reader after run[id] no longer raises ParseError | open, 1 reply |
+| [nf-core/tools](https://github.com/nf-core/tools) | [#4642](https://github.com/nf-core/tools/pull/4642) | bug fix | Fix offline and --no-pull handling in component and pipeline linting (#4613, #4584) | open |
 
 ### Physics and astronomy
 
-53 PRs to 14 repositories: 19 merged, 29 open, 5 closed.
+53 PRs to 14 repositories: 20 merged, 27 open, 6 closed.
 
 | Repo | PR | Type | What it does | Status |
 | --- | --- | --- | --- | --- |
@@ -186,11 +187,11 @@ Every pull request I opened on someone else's research code, rendered from the G
 | [openmc-dev/openmc](https://github.com/openmc-dev/openmc) | [#4241](https://github.com/openmc-dev/openmc/pull/4241) | bug fix | Read matrix rotations from mesh filters through the C API | merged 2026-11-19 |
 | [openmc-dev/openmc](https://github.com/openmc-dev/openmc) | [#4242](https://github.com/openmc-dev/openmc/pull/4242) | bug fix | Scale shared mesh sources once when setting total strength | merged 2026-11-19 |
 | [openmc-dev/openmc](https://github.com/openmc-dev/openmc) | [#4243](https://github.com/openmc-dev/openmc/pull/4243) | bug fix | Preserve mesh identity and transformations when comparing filters | merged 2026-11-19 |
-| [Quandela/Perceval](https://github.com/Quandela/Perceval) | [#802](https://github.com/Quandela/Perceval/pull/802) | bug fix | Make BSDistribution(bsd) copy the source distribution | open |
+| [Quandela/Perceval](https://github.com/Quandela/Perceval) | [#802](https://github.com/Quandela/Perceval/pull/802) | bug fix | Make BSDistribution(bsd) copy the source distribution | merged 2026-11-25 |
 | [Quandela/Perceval](https://github.com/Quandela/Perceval) | [#803](https://github.com/Quandela/Perceval/pull/803) | bug fix | Validate each iteration of a ComputationIterator | merged 2026-11-23 |
 | [Quandela/Perceval](https://github.com/Quandela/Perceval) | [#804](https://github.com/Quandela/Perceval/pull/804) | bug fix | Set ERROR status when execute_sync fails with allow_partial_results | merged 2026-11-23 |
 | [Quandela/Perceval](https://github.com/Quandela/Perceval) | [#805](https://github.com/Quandela/Perceval/pull/805) | bug fix | Reset the Processor source when its noise model is changed | merged 2026-11-20 |
-| [Quandela/Perceval](https://github.com/Quandela/Perceval) | [#806](https://github.com/Quandela/Perceval/pull/806) | bug fix | Fix result insertion for a ComputationIterator without iteration | open |
+| [Quandela/Perceval](https://github.com/Quandela/Perceval) | [#806](https://github.com/Quandela/Perceval/pull/806) | bug fix | Fix result insertion for a ComputationIterator without iteration | closed |
 | [Quandela/Perceval](https://github.com/Quandela/Perceval) | [#807](https://github.com/Quandela/Perceval/pull/807) | bug fix | Fix serialization of detectors without a name | closed |
 | [Quandela/Perceval](https://github.com/Quandela/Perceval) | [#808](https://github.com/Quandela/Perceval/pull/808) | bug fix | Keep min_detected_photons_filter(0) through experiment serialization | merged 2026-11-20 |
 | [Quandela/Perceval](https://github.com/Quandela/Perceval) | [#809](https://github.com/Quandela/Perceval/pull/809) | speedup | Do not copy the experiment in use_phase_noise when there is no phase noise | merged 2026-11-19 |
@@ -205,7 +206,7 @@ Every pull request I opened on someone else's research code, rendered from the G
 
 ### Materials and chemistry
 
-27 PRs to 7 repositories: 2 merged, 11 open, 14 closed.
+27 PRs to 7 repositories: 4 merged, 9 open, 14 closed.
 
 | Repo | PR | Type | What it does | Status |
 | --- | --- | --- | --- | --- |
@@ -232,9 +233,9 @@ Every pull request I opened on someone else's research code, rendered from the G
 | [rowansci/rowan-python](https://github.com/rowansci/rowan-python) | [#19](https://github.com/rowansci/rowan-python/pull/19) | bug fix | Scan energy positions, explicit empty pKa element lists, and folder lookup past the first page | closed |
 | [rowansci/steamroll](https://github.com/rowansci/steamroll) | [#8](https://github.com/rowansci/steamroll/pull/8) | bug fix | Transition-metal conversions keep input atom order and supplied coordinates | open |
 | [rowansci/steamroll](https://github.com/rowansci/steamroll) | [#9](https://github.com/rowansci/steamroll/pull/9) | bug fix | to_rdkit: check transition-metal results against the supplied SMILES | open |
-| [spglib/spglib](https://github.com/spglib/spglib) | [#650](https://github.com/spglib/spglib/pull/650) | bug fix | fix: preserve legacy Python error messages | open |
-| [spglib/spglib](https://github.com/spglib/spglib) | [#651](https://github.com/spglib/spglib/pull/651) | bug fix | fix: identify magnetic groups in oblique primitive bases | open, 4 replies |
-| [spglib/spglib](https://github.com/spglib/spglib) | [#652](https://github.com/spglib/spglib/pull/652) | bug fix | fix(fortran): forward stabilized reciprocal mesh arguments | open |
+| [spglib/spglib](https://github.com/spglib/spglib) | [#650](https://github.com/spglib/spglib/pull/650) | bug fix | fix: preserve legacy Python error messages | merged 2026-11-25 |
+| [spglib/spglib](https://github.com/spglib/spglib) | [#651](https://github.com/spglib/spglib/pull/651) | bug fix | fix: identify magnetic groups in oblique primitive bases | open, 5 replies |
+| [spglib/spglib](https://github.com/spglib/spglib) | [#652](https://github.com/spglib/spglib/pull/652) | bug fix | fix(fortran): forward stabilized reciprocal mesh arguments | merged 2026-11-25 |
 | [spglib/spglib](https://github.com/spglib/spglib) | [#653](https://github.com/spglib/spglib/pull/653) | speedup | perf: prune lattice symmetry candidates by axis length | merged 2026-11-23 |
 
 ### Mathematics
@@ -267,12 +268,12 @@ Every pull request I opened on someone else's research code, rendered from the G
 | [teorth/optimizationproblems](https://github.com/teorth/optimizationproblems) | [#330](https://github.com/teorth/optimizationproblems/pull/330) | bug fix | C82: candidate upper bound 0.2519696460* from a joint degree-104 certificate built on #280 v3, v4 and v5 (unrefereed) | open, 5 replies |
 | [teorth/optimizationproblems](https://github.com/teorth/optimizationproblems) | [#347](https://github.com/teorth/optimizationproblems/pull/347) | bug fix | C22b: candidate limiting bound 7.087559024* (stacked on #342) | open, 1 reply |
 | [teorth/optimizationproblems](https://github.com/teorth/optimizationproblems) | [#350](https://github.com/teorth/optimizationproblems/pull/350) | bug fix | C47: candidate lower bound 1.7055913150* (stacked on #341) | open, 3 replies |
-| [teorth/optimizationproblems](https://github.com/teorth/optimizationproblems) | [#370](https://github.com/teorth/optimizationproblems/pull/370) | bug fix | 49a: candidate lower bound 1.5678643* from a 252303-set two-pendant block (Koshta's block, 21 sets replaced by 32) | open, 4 replies |
+| [teorth/optimizationproblems](https://github.com/teorth/optimizationproblems) | [#370](https://github.com/teorth/optimizationproblems/pull/370) | bug fix | 49a: candidate lower bound 1.5678643* from a 252303-set two-pendant block (Koshta's block, 21 sets replaced by 32) | open, 5 replies |
 | [teorth/optimizationproblems](https://github.com/teorth/optimizationproblems) | [#373](https://github.com/teorth/optimizationproblems/pull/373) | bug fix | 8a: C8 = 2/log γ_1, a corollary of OpenAI's 7/8 quasi-Riemann hypothesis | merged 2026-11-22 |
 
 ### General tools
 
-21 PRs to 7 repositories: 2 merged, 19 open, 0 closed.
+21 PRs to 7 repositories: 2 merged, 18 open, 1 closed.
 
 | Repo | PR | Type | What it does | Status |
 | --- | --- | --- | --- | --- |
@@ -287,7 +288,7 @@ Every pull request I opened on someone else's research code, rendered from the G
 | [lmfit/lmfit-py](https://github.com/lmfit/lmfit-py) | [#1068](https://github.com/lmfit/lmfit-py/pull/1068) | bug fix | FIX: use component prefixes in eval_uncertainty | open, 1 reply |
 | [lmfit/lmfit-py](https://github.com/lmfit/lmfit-py) | [#1069](https://github.com/lmfit/lmfit-py/pull/1069) | bug fix | FIX: handle sequence inputs with nan_policy='omit' | open, 1 reply |
 | [lmfit/lmfit-py](https://github.com/lmfit/lmfit-py) | [#1070](https://github.com/lmfit/lmfit-py/pull/1070) | bug fix | FIX: preserve directories when loading saved models from Paths | open, 1 reply |
-| [pymc-devs/pymc](https://github.com/pymc-devs/pymc) | [#8643](https://github.com/pymc-devs/pymc/pull/8643) | bug fix | Fix MultiTrace slicing counts and negative strides | open |
+| [pymc-devs/pymc](https://github.com/pymc-devs/pymc) | [#8643](https://github.com/pymc-devs/pymc/pull/8643) | bug fix | Fix MultiTrace slicing counts and negative strides | closed |
 | [pymc-devs/pymc](https://github.com/pymc-devs/pymc) | [#8644](https://github.com/pymc-devs/pymc/pull/8644) | bug fix | Initialize variational groups in their variable order | open |
 | [pymc-devs/pymc](https://github.com/pymc-devs/pymc) | [#8645](https://github.com/pymc-devs/pymc/pull/8645) | bug fix | Preserve dimension names in ZarrTrace without coordinate labels | open |
 | [pymc-devs/pymc](https://github.com/pymc-devs/pymc) | [#8646](https://github.com/pymc-devs/pymc/pull/8646) | bug fix | Flatten start_sigma arrays when initializing ADVI | open |

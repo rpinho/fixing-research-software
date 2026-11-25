@@ -230,3 +230,4 @@ tskit-dev/tskit	3513	biology	speedup	Avoid per-site copies when writing VCF
 tskit-dev/tskit	3514	biology	bug fix	Apply NEXUS node labels to alignment rows
 laminlabs/readfcs	50	biology	bug fix	Read FCS files that have channel names but no marker names ($PnS)
 pymzml/pymzML	420	biology	bug fix	Iterating a Reader after run[id] no longer raises ParseError
+nf-core/tools	4642	biology	bug fix	Fix offline and --no-pull handling in component and pipeline linting (#4613, #4584)
