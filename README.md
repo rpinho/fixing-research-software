@@ -30,11 +30,11 @@ Minor defects are included in the confirmed counts. Reports preserve the limits 
 Every pull request I opened on someone else's research code, rendered from the GitHub API by `tools/render_prs.py` and refreshed daily. Bug fixes were confirmed by a referee from a different model family, with a test that fails before the fix; speedups were checked for identical outputs. "Replies" counts maintainers' comments and reviews, not bots.
 
 <!-- auto:prs -->
-232 PRs to 63 repositories: 59 merged, 144 open, 29 closed.
+241 PRs to 69 repositories: 68 merged, 143 open, 30 closed.
 
 ### Biology
 
-105 PRs to 34 repositories: 21 merged, 79 open, 5 closed.
+111 PRs to 40 repositories: 25 merged, 81 open, 5 closed.
 
 | Repo | PR | Type | What it does | Status |
 | --- | --- | --- | --- | --- |
@@ -51,9 +51,9 @@ Every pull request I opened on someone else's research code, rendered from the G
 | [ArcInstitute/evo2](https://github.com/ArcInstitute/evo2) | [#236](https://github.com/ArcInstitute/evo2/pull/236) | bug fix | An interrupted shard merge no longer leaves a truncated checkpoint that later loads accept | open |
 | [ArcInstitute/state](https://github.com/ArcInstitute/state) | [#283](https://github.com/ArcInstitute/state/pull/283) | bug fix | Gene mapping uses the detected gene-name column, so genes named only there aren't dropped | open |
 | [bioio-devs/bioio](https://github.com/bioio-devs/bioio) | [#236](https://github.com/bioio-devs/bioio/pull/236) | bug fix | bugfix/preserve-xarray-metadata | open, 1 reply |
-| [biotite-dev/biotite](https://github.com/biotite-dev/biotite) | [#1037](https://github.com/biotite-dev/biotite/pull/1037) | bug fix | Fix `check_in_box()` returning atoms inside the box | open |
+| [biotite-dev/biotite](https://github.com/biotite-dev/biotite) | [#1037](https://github.com/biotite-dev/biotite/pull/1037) | bug fix | Fix `check_in_box()` returning atoms inside the box | open, 1 reply |
 | [biotite-dev/biotite](https://github.com/biotite-dev/biotite) | [#1038](https://github.com/biotite-dev/biotite/pull/1038) | bug fix | Reject GRO stacks with unequal model lengths | open |
-| [biotite-dev/biotite](https://github.com/biotite-dev/biotite) | [#1039](https://github.com/biotite-dev/biotite/pull/1039) | bug fix | Fix GFF annotation grouping for discontinuous features | open |
+| [biotite-dev/biotite](https://github.com/biotite-dev/biotite) | [#1039](https://github.com/biotite-dev/biotite/pull/1039) | bug fix | Fix GFF annotation grouping for discontinuous features | open, 1 reply |
 | [biotite-dev/biotite](https://github.com/biotite-dev/biotite) | [#1040](https://github.com/biotite-dev/biotite/pull/1040) | bug fix | Fix `to_sequence()` chain selection for atom array stacks | open |
 | [chaidiscovery/chai-lab](https://github.com/chaidiscovery/chai-lab) | [#437](https://github.com/chaidiscovery/chai-lab/pull/437) | bug fix | Merging A3M files from the same database keeps every file's hits | merged 2026-11-19 |
 | [chaidiscovery/chai-lab](https://github.com/chaidiscovery/chai-lab) | [#438](https://github.com/chaidiscovery/chai-lab/pull/438) | bug fix | Template lookup keeps chain names like 001 or NA as strings | open |
@@ -80,10 +80,10 @@ Every pull request I opened on someone else's research code, rendered from the G
 | [latchbio/latch](https://github.com/latchbio/latch) | [#626](https://github.com/latchbio/latch/pull/626) | bug fix | launch: send false Nextflow flags and pick the File/Dir union variant by type | open |
 | [latchbio/latch](https://github.com/latchbio/latch) | [#627](https://github.com/latchbio/latch/pull/627) | bug fix | file_glob: put a slash between remote_directory and the file name | open |
 | [latchbio/scbench](https://github.com/latchbio/scbench) | [#8](https://github.com/latchbio/scbench/pull/8) | bug fix | scbench batch skips evals/manifest.json instead of counting it as a failed eval | open |
-| [levitsky/pyteomics](https://github.com/levitsky/pyteomics) | [#238](https://github.com/levitsky/pyteomics/pull/238) | bug fix | Write MGF retention-time ranges | open, 1 reply |
+| [levitsky/pyteomics](https://github.com/levitsky/pyteomics) | [#238](https://github.com/levitsky/pyteomics/pull/238) | bug fix | Write MGF retention-time ranges | merged 2026-11-26 |
 | [levitsky/pyteomics](https://github.com/levitsky/pyteomics) | [#239](https://github.com/levitsky/pyteomics/pull/239) | bug fix | Apply fixed ProForma modifications at the specified terminus | open |
-| [levitsky/pyteomics](https://github.com/levitsky/pyteomics) | [#240](https://github.com/levitsky/pyteomics/pull/240) | bug fix | Check spectrum IDs in MzMLb membership tests | open |
-| [levitsky/pyteomics](https://github.com/levitsky/pyteomics) | [#241](https://github.com/levitsky/pyteomics/pull/241) | bug fix | Use the charge state passed to ProForma.composition | open |
+| [levitsky/pyteomics](https://github.com/levitsky/pyteomics) | [#240](https://github.com/levitsky/pyteomics/pull/240) | bug fix | Check spectrum IDs in MzMLb membership tests | merged 2026-11-26 |
+| [levitsky/pyteomics](https://github.com/levitsky/pyteomics) | [#241](https://github.com/levitsky/pyteomics/pull/241) | bug fix | Use the charge state passed to ProForma.composition | merged 2026-11-26 |
 | [levitsky/pyteomics](https://github.com/levitsky/pyteomics) | [#242](https://github.com/levitsky/pyteomics/pull/242) | bug fix | Keep PSM identities when streaming FDR-filtered results | open |
 | [levitsky/pyteomics](https://github.com/levitsky/pyteomics) | [#243](https://github.com/levitsky/pyteomics/pull/243) | speedup | Reuse log-factorials in q-value correction | open |
 | [mdtraj/mdtraj](https://github.com/mdtraj/mdtraj) | [#2236](https://github.com/mdtraj/mdtraj/pull/2236) | bug fix | Resolve mmCIF connections using label identifiers | open |
@@ -121,7 +121,7 @@ Every pull request I opened on someone else's research code, rendered from the G
 | [scikit-bio/scikit-bio](https://github.com/scikit-bio/scikit-bio) | [#2679](https://github.com/scikit-bio/scikit-bio/pull/2679) | bug fix | BUG: update stored IDs in OrdinationResults.rename | open |
 | [scikit-bio/scikit-bio](https://github.com/scikit-bio/scikit-bio) | [#2680](https://github.com/scikit-bio/scikit-bio/pull/2680) | bug fix | BUG: treat missing lengths as zero while climbing in root_at_midpoint | open |
 | [scverse/scanpy](https://github.com/scverse/scanpy) | [#4531](https://github.com/scverse/scanpy/pull/4531) | bug fix | fix: match expression layers before reusing marker statistics | open |
-| [scverse/scanpy](https://github.com/scverse/scanpy) | [#4532](https://github.com/scverse/scanpy/pull/4532) | bug fix | fix: keep legacy graph metrics usable without anndata.acc | open, 1 reply |
+| [scverse/scanpy](https://github.com/scverse/scanpy) | [#4532](https://github.com/scverse/scanpy/pull/4532) | bug fix | fix: keep legacy graph metrics usable without anndata.acc | merged 2026-11-26 |
 | [scverse/scanpy](https://github.com/scverse/scanpy) | [#4533](https://github.com/scverse/scanpy/pull/4533) | bug fix | fix: derive PCA defaults from the selected representation | open, 1 reply |
 | [scverse/scanpy](https://github.com/scverse/scanpy) | [#4534](https://github.com/scverse/scanpy/pull/4534) | bug fix | fix: preserve gene pool alignment in score_genes | open |
 | [seqeralabs/nf-metro](https://github.com/seqeralabs/nf-metro) | [#2172](https://github.com/seqeralabs/nf-metro/pull/2172) | bug fix | Converted metro maps keep edges into dead-end processes in other sections | merged 2026-11-22 |
@@ -143,18 +143,24 @@ Every pull request I opened on someone else's research code, rendered from the G
 | [laminlabs/readfcs](https://github.com/laminlabs/readfcs) | [#50](https://github.com/laminlabs/readfcs/pull/50) | bug fix | Read FCS files that have channel names but no marker names ($PnS) | open |
 | [pymzml/pymzML](https://github.com/pymzml/pymzML) | [#420](https://github.com/pymzml/pymzML/pull/420) | bug fix | Iterating a Reader after run[id] no longer raises ParseError | open, 1 reply |
 | [nf-core/tools](https://github.com/nf-core/tools) | [#4642](https://github.com/nf-core/tools/pull/4642) | bug fix | Fix offline and --no-pull handling in component and pipeline linting (#4613, #4584) | open |
+| [bioio-devs/bioio-base](https://github.com/bioio-devs/bioio-base) | [#90](https://github.com/bioio-devs/bioio-base/pull/90) | bug fix | Percent-encode spaces and non-ASCII characters in HTTP(S) URL paths in pathlike_to_fs | open |
+| [whitews/FlowKit](https://github.com/whitews/FlowKit) | [#287](https://github.com/whitews/FlowKit/pull/287) | bug fix | Support 1-based numeric channel indices in FCS $SPILLOVER/$SPILL headers (#264) | open |
+| [CompOmics/psm_utils](https://github.com/CompOmics/psm_utils) | [#156](https://github.com/CompOmics/psm_utils/pull/156) | bug fix | Map MaxQuant modification labels to ProForma tags in MSMSReader (#138) | open |
+| [bioio-devs/bioio-ome-tiff](https://github.com/bioio-devs/bioio-ome-tiff) | [#59](https://github.com/bioio-devs/bioio-ome-tiff/pull/59) | bug fix | Use native TIFF tile/strip dask chunks without open file handles (#43) | open |
+| [CompOmics/deeplc](https://github.com/CompOmics/deeplc) | [#139](https://github.com/CompOmics/deeplc/pull/139) | bug fix | Make CPU predictions thread-count invariant and floor nonnegative linear fallback (#136) | open |
+| [CompOmics/ms2rescore](https://github.com/CompOmics/ms2rescore) | [#284](https://github.com/CompOmics/ms2rescore/pull/284) | bug fix | Handle missing Precursor (None) in spectrum parsing, annotation, and MS2PIP features (#280) | open |
 
 ### Physics and astronomy
 
-53 PRs to 14 repositories: 20 merged, 27 open, 6 closed.
+56 PRs to 14 repositories: 25 merged, 25 open, 6 closed.
 
 | Repo | PR | Type | What it does | Status |
 | --- | --- | --- | --- | --- |
-| [adrn/gala](https://github.com/adrn/gala) | [#680](https://github.com/adrn/gala/pull/680) | bug fix | Preserve mock stream metadata through HDF5 | open, 1 reply |
-| [adrn/gala](https://github.com/adrn/gala) | [#681](https://github.com/adrn/gala/pull/681) | bug fix | Honor the median option for Staeckel focal lengths | open |
-| [adrn/gala](https://github.com/adrn/gala) | [#682](https://github.com/adrn/gala/pull/682) | bug fix | Use elapsed time in fast Lyapunov estimates | open |
-| [adrn/gala](https://github.com/adrn/gala) | [#683](https://github.com/adrn/gala/pull/683) | bug fix | Use the toy potential time unit when fitting O2GF frequencies | open, 1 reply |
-| [adrn/gala](https://github.com/adrn/gala) | [#684](https://github.com/adrn/gala/pull/684) | speedup | Use matrix products for O2GF mode sums | open, 1 reply |
+| [adrn/gala](https://github.com/adrn/gala) | [#680](https://github.com/adrn/gala/pull/680) | bug fix | Preserve mock stream metadata through HDF5 | merged 2026-11-26 |
+| [adrn/gala](https://github.com/adrn/gala) | [#681](https://github.com/adrn/gala/pull/681) | bug fix | Honor the median option for Staeckel focal lengths | merged 2026-11-26 |
+| [adrn/gala](https://github.com/adrn/gala) | [#682](https://github.com/adrn/gala/pull/682) | bug fix | Use elapsed time in fast Lyapunov estimates | merged 2026-11-26 |
+| [adrn/gala](https://github.com/adrn/gala) | [#683](https://github.com/adrn/gala/pull/683) | bug fix | Use the toy potential time unit when fitting O2GF frequencies | merged 2026-11-26 |
+| [adrn/gala](https://github.com/adrn/gala) | [#684](https://github.com/adrn/gala/pull/684) | speedup | Use matrix products for O2GF mode sums | merged 2026-11-26 |
 | [astropy/astropy](https://github.com/astropy/astropy) | [#20894](https://github.com/astropy/astropy/pull/20894) | bug fix | Fix sigma_clip rejection masks for Quantity input | closed |
 | [astropy/astropy](https://github.com/astropy/astropy) | [#20895](https://github.com/astropy/astropy/pull/20895) | bug fix | Honor zero sigma bounds in SigmaClip | closed |
 | [astropy/astropy](https://github.com/astropy/astropy) | [#20896](https://github.com/astropy/astropy/pull/20896) | bug fix | Fix array indexing of scalar Distribution | closed |
@@ -174,7 +180,7 @@ Every pull request I opened on someone else's research code, rendered from the G
 | [healpy/healpy](https://github.com/healpy/healpy) | [#1152](https://github.com/healpy/healpy/pull/1152) | bug fix | Fix mmax handling in harmonic_ud_grade | open |
 | [healpy/healpy](https://github.com/healpy/healpy) | [#1153](https://github.com/healpy/healpy/pull/1153) | bug fix | Fix string column names in write_map | open |
 | [healpy/healpy](https://github.com/healpy/healpy) | [#1154](https://github.com/healpy/healpy/pull/1154) | bug fix | Fix ud_grade averaging with non-finite pixels | open |
-| [joshspeagle/dynesty](https://github.com/joshspeagle/dynesty) | [#529](https://github.com/joshspeagle/dynesty/pull/529) | bug fix | fix iteration count for stopped merged runs | open |
+| [joshspeagle/dynesty](https://github.com/joshspeagle/dynesty) | [#529](https://github.com/joshspeagle/dynesty/pull/529) | bug fix | fix iteration count for stopped merged runs | open, 1 reply |
 | [joshspeagle/dynesty](https://github.com/joshspeagle/dynesty) | [#530](https://github.com/joshspeagle/dynesty/pull/530) | bug fix | fix information for zero reweighting factors | open |
 | [joshspeagle/dynesty](https://github.com/joshspeagle/dynesty) | [#531](https://github.com/joshspeagle/dynesty/pull/531) | bug fix | fix strand IDs when merging independent runs | open |
 | [lightkurve/lightkurve](https://github.com/lightkurve/lightkurve) | [#1595](https://github.com/lightkurve/lightkurve/pull/1595) | bug fix | Fixed local FITS time units for reordered columns | open |
@@ -203,10 +209,13 @@ Every pull request I opened on someone else's research code, rendered from the G
 | [tenpy/tenpy](https://github.com/tenpy/tenpy) | [#781](https://github.com/tenpy/tenpy/pull/781) | bug fix | Fix dropping charges on grouped sites of different dimensions | merged 2026-11-20 |
 | [tenpy/tenpy](https://github.com/tenpy/tenpy) | [#782](https://github.com/tenpy/tenpy/pull/782) | bug fix | Fix MPO construction for empty Hamiltonians | merged 2026-11-20 |
 | [tenpy/tenpy](https://github.com/tenpy/tenpy) | [#783](https://github.com/tenpy/tenpy/pull/783) | bug fix | Preserve Jordan-Wigner parity for grouped independent charges | merged 2026-11-20 |
+| [openmc-dev/openmc](https://github.com/openmc-dev/openmc) | [#4257](https://github.com/openmc-dev/openmc/pull/4257) | bug fix | Disambiguate colliding mesh, filter, and tally IDs in get_microxs_and_flux (#3549) | open |
+| [adrn/gala](https://github.com/adrn/gala) | [#690](https://github.com/adrn/gala/pull/690) | bug fix | Use yaml.safe_load/safe_dump for potential YAML and orbit HDF5 I/O (#687) | open |
+| [tenpy/tenpy](https://github.com/tenpy/tenpy) | [#796](https://github.com/tenpy/tenpy/pull/796) | bug fix | Use planar leg permutations and level-separated hidden-leg restoration for fermionic DMRG (#762) | open |
 
 ### Materials and chemistry
 
-27 PRs to 7 repositories: 4 merged, 9 open, 14 closed.
+27 PRs to 7 repositories: 4 merged, 8 open, 15 closed.
 
 | Repo | PR | Type | What it does | Status |
 | --- | --- | --- | --- | --- |
@@ -234,7 +243,7 @@ Every pull request I opened on someone else's research code, rendered from the G
 | [rowansci/steamroll](https://github.com/rowansci/steamroll) | [#8](https://github.com/rowansci/steamroll/pull/8) | bug fix | Transition-metal conversions keep input atom order and supplied coordinates | open |
 | [rowansci/steamroll](https://github.com/rowansci/steamroll) | [#9](https://github.com/rowansci/steamroll/pull/9) | bug fix | to_rdkit: check transition-metal results against the supplied SMILES | open |
 | [spglib/spglib](https://github.com/spglib/spglib) | [#650](https://github.com/spglib/spglib/pull/650) | bug fix | fix: preserve legacy Python error messages | merged 2026-11-25 |
-| [spglib/spglib](https://github.com/spglib/spglib) | [#651](https://github.com/spglib/spglib/pull/651) | bug fix | fix: identify magnetic groups in oblique primitive bases | open, 5 replies |
+| [spglib/spglib](https://github.com/spglib/spglib) | [#651](https://github.com/spglib/spglib/pull/651) | bug fix | fix: identify magnetic groups in oblique primitive bases | closed |
 | [spglib/spglib](https://github.com/spglib/spglib) | [#652](https://github.com/spglib/spglib/pull/652) | bug fix | fix(fortran): forward stabilized reciprocal mesh arguments | merged 2026-11-25 |
 | [spglib/spglib](https://github.com/spglib/spglib) | [#653](https://github.com/spglib/spglib/pull/653) | speedup | perf: prune lattice symmetry candidates by axis length | merged 2026-11-23 |
 

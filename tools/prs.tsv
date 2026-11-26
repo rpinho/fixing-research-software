@@ -231,3 +231,12 @@ tskit-dev/tskit	3514	biology	bug fix	Apply NEXUS node labels to alignment rows
 laminlabs/readfcs	50	biology	bug fix	Read FCS files that have channel names but no marker names ($PnS)
 pymzml/pymzML	420	biology	bug fix	Iterating a Reader after run[id] no longer raises ParseError
 nf-core/tools	4642	biology	bug fix	Fix offline and --no-pull handling in component and pipeline linting (#4613, #4584)
+bioio-devs/bioio-base	90	biology	bug fix	Percent-encode spaces and non-ASCII characters in HTTP(S) URL paths in pathlike_to_fs
+whitews/FlowKit	287	biology	bug fix	Support 1-based numeric channel indices in FCS $SPILLOVER/$SPILL headers (#264)
+openmc-dev/openmc	4257	physics and astronomy	bug fix	Disambiguate colliding mesh, filter, and tally IDs in get_microxs_and_flux (#3549)
+CompOmics/psm_utils	156	biology	bug fix	Map MaxQuant modification labels to ProForma tags in MSMSReader (#138)
+bioio-devs/bioio-ome-tiff	59	biology	bug fix	Use native TIFF tile/strip dask chunks without open file handles (#43)
+adrn/gala	690	physics and astronomy	bug fix	Use yaml.safe_load/safe_dump for potential YAML and orbit HDF5 I/O (#687)
+tenpy/tenpy	796	physics and astronomy	bug fix	Use planar leg permutations and level-separated hidden-leg restoration for fermionic DMRG (#762)
+CompOmics/deeplc	139	biology	bug fix	Make CPU predictions thread-count invariant and floor nonnegative linear fallback (#136)
+CompOmics/ms2rescore	284	biology	bug fix	Handle missing Precursor (None) in spectrum parsing, annotation, and MS2PIP features (#280)
