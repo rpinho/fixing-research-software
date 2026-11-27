@@ -240,3 +240,16 @@ adrn/gala	690	physics and astronomy	bug fix	Use yaml.safe_load/safe_dump for pot
 tenpy/tenpy	796	physics and astronomy	bug fix	Use planar leg permutations and level-separated hidden-leg restoration for fermionic DMRG (#762)
 CompOmics/deeplc	139	biology	bug fix	Make CPU predictions thread-count invariant and floor nonnegative linear fallback (#136)
 CompOmics/ms2rescore	284	biology	bug fix	Handle missing Precursor (None) in spectrum parsing, annotation, and MS2PIP features (#280)
+tenpy/tenpy	797	physics and astronomy	bug fix	Preserve hidden-leg partitions in DMRG diag, matvec, and mixed_svd (#763)
+laminlabs/lamindb-setup	1448	biology	bug fix	Resolve symlinked cache roots in cache containment and set_cache_dir (lamindb#4045)
+laminlabs/bionty	399	biology	bug fix	Infer organism and source for Protein.from_source(uniprotkb_id=...) (#392)
+open2c/pairtools	288	biology	bug fix	Initialize AlignedSegment in makeAlignedSegmentPairtoolized and handle missing SEQ (#281)
+open2c/pairtools	289	biology	bug fix	Fix pairtools select column indexing with --remove-columns and AST condition binding (#279)
+MannLabs/alphadia	976	biology	bug fix	Fix target-decoy master protein leakage in heuristic protein grouping (grouping.py)
+BioPandas/biopandas	172	biology	bug fix	Preserve insertion codes, alt_loc, formal charges, and encounter-order chain offsets in convert_to_pandas_pdb
+MultiQC/MultiQC	3759	biology	bug fix	Kraken: fix ZeroDivisionError on zero distinct minimizers (str '0' != 0 guard)
+nextstrain/augur	2076	biology	bug fix	filter: pass na_filter=False in read_weights_file to preserve literal NA group values
+biodatageeks/polars-bio	526	biology	bug fix	fix: align cols1/cols2 order, sweep-line quoting, and coordinate metadata in coverage() and count_overlaps()
+MannLabs/alphabase	479	biology	bug fix	Fix LibraryReaderBase silently dropping precursors with partial None/NaN metadata (+ categorical handling)
+mdshw5/pyfaidx	262	biology	bug fix	Fix off-by-one bisect_left BGZF block-boundary seek in Faidx.from_file and _long_name_from_bgzf
+deeptools/pyBigWig	175	biology	bug fix	Fix zoom-level blockSum truncation, nBases division, and zero-sum handling in libBigWig/bwStats.c

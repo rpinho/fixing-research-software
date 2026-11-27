@@ -23,6 +23,7 @@ HOME = "https://github.com/rpinho/fixing-research-software"
 BOTS = re.compile(r"bot|copilot|reviewer|github-actions|gemini|coderabbit|sourcery|codecov|codspeed|^claude$|^rpinho$", re.I)
 TYPES = ("bug fix", "speedup", "tests/CI", "tool")
 FIELDS = ("biology", "physics and astronomy", "materials and chemistry", "mathematics", "general tools")
+ALIASES = {"bio": "biology", "physics": "physics and astronomy", "math": "mathematics"}  # short names lanes append
 
 
 def api(path: str):
@@ -61,6 +62,7 @@ def load():
         if not line.strip() or line.startswith("#"):
             continue
         repo, number, field, kind, desc = line.split("\t")
+        field = ALIASES.get(field, field)
         if kind not in TYPES or field not in FIELDS:
             raise SystemExit(f"prs.tsv: bad type {kind!r} or field {field!r} for {repo}#{number}")
         rows.append(dict(repo=repo, number=number, field=field, kind=kind, desc=desc))
