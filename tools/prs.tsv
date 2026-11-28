@@ -253,3 +253,14 @@ biodatageeks/polars-bio	526	biology	bug fix	fix: align cols1/cols2 order, sweep-
 MannLabs/alphabase	479	biology	bug fix	Fix LibraryReaderBase silently dropping precursors with partial None/NaN metadata (+ categorical handling)
 mdshw5/pyfaidx	262	biology	bug fix	Fix off-by-one bisect_left BGZF block-boundary seek in Faidx.from_file and _long_name_from_bgzf
 deeptools/pyBigWig	175	biology	bug fix	Fix zoom-level blockSum truncation, nBases division, and zero-sum handling in libBigWig/bwStats.c
+brentp/cyvcf2	342	biology	bug fix	Missing GL values became PL 0 (best genotype) in gt_phred_ll_* for GL-only VCFs
+mdshw5/pyfaidx	266	biology	bug fix	FastaVariant used the first ALT whatever the genotype called (wrong consensus base on multiallelic SNPs); variant_sites raised on contigs absent from the VCF
+mdshw5/pyfaidx	267	biology	bug fix	get_seq(rc=True) raised TypeError with as_raw=True
+mdshw5/pyfaidx	269	biology	bug fix	faidx --auto-strand printed nothing or raised on descending regions
+mdshw5/pyfaidx	270	biology	bug fix	faidx --long-names dropped the defline with a region; --split-files nucleotide tables lost their header
+MultiQC/MultiQC	3764	biology	bug fix	fastp top overrepresented sequences table showed a fraction in the '% of all reads' column (100x too small)
+mdshw5/pyfaidx	271	biology	bug fix	MutableFastaRecord treated record[:0] as the whole record (empty write raised; full-length write overwrote it)
+mdshw5/pyfaidx	272	biology	bug fix	FastaVariant.get_spliced_seq returned the reference bases, not the sample consensus
+biodatageeks/polars-bio	528	biology	bug fix	scan_gff lost an earlier filter (and computed values) on a second select
+biodatageeks/datafusion-bio-formats	279	biology	bug fix	GFF pushed start filters compared 0-based queries to 1-based starts (silently dropped rows); start/end IN lists dropped every row
+biodatageeks/datafusion-bio-formats	280	biology	bug fix	GFF attribute values left %25 and other escapes undecoded
