@@ -30,11 +30,11 @@ Minor defects are included in the confirmed counts. Reports preserve the limits 
 Every pull request I opened on someone else's research code, rendered from the GitHub API by `tools/render_prs.py` and refreshed daily. Bug fixes were confirmed by a referee from a different model family, with a test that fails before the fix; speedups were checked for identical outputs. "Replies" counts maintainers' comments and reviews, not bots.
 
 <!-- auto:prs -->
-265 PRs to 81 repositories: 84 merged, 151 open, 30 closed.
+265 PRs to 81 repositories: 95 merged, 140 open, 30 closed.
 
 ### Biology
 
-134 PRs to 52 repositories: 39 merged, 90 open, 5 closed.
+134 PRs to 52 repositories: 45 merged, 84 open, 5 closed.
 
 | Repo | PR | Type | What it does | Status |
 | --- | --- | --- | --- | --- |
@@ -59,9 +59,9 @@ Every pull request I opened on someone else's research code, rendered from the G
 | [chaidiscovery/chai-lab](https://github.com/chaidiscovery/chai-lab) | [#438](https://github.com/chaidiscovery/chai-lab/pull/438) | bug fix | Template lookup keeps chain names like 001 or NA as strings | open |
 | [daler/pybedtools](https://github.com/daler/pybedtools) | [#434](https://github.com/daler/pybedtools/pull/434) | bug fix | preserve input rows when indexing presorted files | merged 2026-11-27 |
 | [daler/pybedtools](https://github.com/daler/pybedtools) | [#435](https://github.com/daler/pybedtools/pull/435) | bug fix | fix generator completion in randomstats | merged 2026-11-28 |
-| [daler/pybedtools](https://github.com/daler/pybedtools) | [#436](https://github.com/daler/pybedtools/pull/436) | bug fix | accept pathlib paths in intersection database lists | open, 1 reply |
-| [daler/pybedtools](https://github.com/daler/pybedtools) | [#437](https://github.com/daler/pybedtools/pull/437) | bug fix | preserve mate position 1 when iterating over BAM | open |
-| [daler/pybedtools](https://github.com/daler/pybedtools) | [#438](https://github.com/daler/pybedtools/pull/438) | speedup | count BAM and CRAM records without converting intervals | open |
+| [daler/pybedtools](https://github.com/daler/pybedtools) | [#436](https://github.com/daler/pybedtools/pull/436) | bug fix | accept pathlib paths in intersection database lists | merged 2026-11-28 |
+| [daler/pybedtools](https://github.com/daler/pybedtools) | [#437](https://github.com/daler/pybedtools/pull/437) | bug fix | preserve mate position 1 when iterating over BAM | merged 2026-11-28 |
+| [daler/pybedtools](https://github.com/daler/pybedtools) | [#438](https://github.com/daler/pybedtools/pull/438) | speedup | count BAM and CRAM records without converting intervals | merged 2026-11-28 |
 | [deeptools/deepTools](https://github.com/deeptools/deepTools) | [#1502](https://github.com/deeptools/deepTools/pull/1502) | bug fix | fix: keep computeMatrix groups distinct when filenames match | open |
 | [deeptools/deepTools](https://github.com/deeptools/deepTools) | [#1503](https://github.com/deeptools/deepTools/pull/1503) | bug fix | fix: apply zero thresholds in computeMatrix | open |
 | [deeptools/deepTools](https://github.com/deeptools/deepTools) | [#1504](https://github.com/deeptools/deepTools/pull/1504) | bug fix | fix: score singleton and two-row heatmap clusters correctly | open |
@@ -147,7 +147,7 @@ Every pull request I opened on someone else's research code, rendered from the G
 | [whitews/FlowKit](https://github.com/whitews/FlowKit) | [#287](https://github.com/whitews/FlowKit/pull/287) | bug fix | Support 1-based numeric channel indices in FCS $SPILLOVER/$SPILL headers (#264) | open |
 | [CompOmics/psm_utils](https://github.com/CompOmics/psm_utils) | [#156](https://github.com/CompOmics/psm_utils/pull/156) | bug fix | Map MaxQuant modification labels to ProForma tags in MSMSReader (#138) | open |
 | [bioio-devs/bioio-ome-tiff](https://github.com/bioio-devs/bioio-ome-tiff) | [#59](https://github.com/bioio-devs/bioio-ome-tiff/pull/59) | bug fix | Use native TIFF tile/strip dask chunks without open file handles (#43) | open, 1 reply |
-| [CompOmics/deeplc](https://github.com/CompOmics/deeplc) | [#139](https://github.com/CompOmics/deeplc/pull/139) | bug fix | Make CPU predictions thread-count invariant and floor nonnegative linear fallback (#136) | open |
+| [CompOmics/deeplc](https://github.com/CompOmics/deeplc) | [#139](https://github.com/CompOmics/deeplc/pull/139) | bug fix | Make CPU predictions thread-count invariant and floor nonnegative linear fallback (#136) | merged 2026-11-29 |
 | [CompOmics/ms2rescore](https://github.com/CompOmics/ms2rescore) | [#284](https://github.com/CompOmics/ms2rescore/pull/284) | bug fix | Handle missing Precursor (None) in spectrum parsing, annotation, and MS2PIP features (#280) | open |
 | [laminlabs/lamindb-setup](https://github.com/laminlabs/lamindb-setup) | [#1448](https://github.com/laminlabs/lamindb-setup/pull/1448) | bug fix | Resolve symlinked cache roots in cache containment and set_cache_dir (lamindb#4045) | open |
 | [laminlabs/bionty](https://github.com/laminlabs/bionty) | [#399](https://github.com/laminlabs/bionty/pull/399) | bug fix | Infer organism and source for Protein.from_source(uniprotkb_id=...) (#392) | open |
@@ -167,9 +167,9 @@ Every pull request I opened on someone else's research code, rendered from the G
 | [mdshw5/pyfaidx](https://github.com/mdshw5/pyfaidx) | [#269](https://github.com/mdshw5/pyfaidx/pull/269) | bug fix | faidx --auto-strand printed nothing or raised on descending regions | merged 2026-11-28 |
 | [mdshw5/pyfaidx](https://github.com/mdshw5/pyfaidx) | [#270](https://github.com/mdshw5/pyfaidx/pull/270) | bug fix | faidx --long-names dropped the defline with a region; --split-files nucleotide tables lost their header | merged 2026-11-28 |
 | [MultiQC/MultiQC](https://github.com/MultiQC/MultiQC) | [#3764](https://github.com/MultiQC/MultiQC/pull/3764) | bug fix | fastp top overrepresented sequences table showed a fraction in the '% of all reads' column (100x too small) | open |
-| [mdshw5/pyfaidx](https://github.com/mdshw5/pyfaidx) | [#271](https://github.com/mdshw5/pyfaidx/pull/271) | bug fix | MutableFastaRecord treated record[:0] as the whole record (empty write raised; full-length write overwrote it) | open |
-| [mdshw5/pyfaidx](https://github.com/mdshw5/pyfaidx) | [#272](https://github.com/mdshw5/pyfaidx/pull/272) | bug fix | FastaVariant.get_spliced_seq returned the reference bases, not the sample consensus | open |
-| [biodatageeks/polars-bio](https://github.com/biodatageeks/polars-bio) | [#528](https://github.com/biodatageeks/polars-bio/pull/528) | bug fix | scan_gff lost an earlier filter (and computed values) on a second select | open |
+| [mdshw5/pyfaidx](https://github.com/mdshw5/pyfaidx) | [#271](https://github.com/mdshw5/pyfaidx/pull/271) | bug fix | MutableFastaRecord treated record[:0] as the whole record (empty write raised; full-length write overwrote it) | merged 2026-11-28 |
+| [mdshw5/pyfaidx](https://github.com/mdshw5/pyfaidx) | [#272](https://github.com/mdshw5/pyfaidx/pull/272) | bug fix | FastaVariant.get_spliced_seq returned the reference bases, not the sample consensus | merged 2026-11-28 |
+| [biodatageeks/polars-bio](https://github.com/biodatageeks/polars-bio) | [#528](https://github.com/biodatageeks/polars-bio/pull/528) | bug fix | scan_gff lost an earlier filter (and computed values) on a second select | open, 2 replies |
 | [biodatageeks/datafusion-bio-formats](https://github.com/biodatageeks/datafusion-bio-formats) | [#279](https://github.com/biodatageeks/datafusion-bio-formats/pull/279) | bug fix | GFF pushed start filters compared 0-based queries to 1-based starts (silently dropped rows); start/end IN lists dropped every row | open |
 | [biodatageeks/datafusion-bio-formats](https://github.com/biodatageeks/datafusion-bio-formats) | [#280](https://github.com/biodatageeks/datafusion-bio-formats/pull/280) | bug fix | GFF attribute values left %25 and other escapes undecoded | open |
 
@@ -273,7 +273,7 @@ Every pull request I opened on someone else's research code, rendered from the G
 
 ### Mathematics
 
-26 PRs to 1 repository: 12 merged, 11 open, 3 closed.
+26 PRs to 1 repository: 17 merged, 6 open, 3 closed.
 
 | Repo | PR | Type | What it does | Status |
 | --- | --- | --- | --- | --- |
@@ -283,23 +283,23 @@ Every pull request I opened on someone else's research code, rendered from the G
 | [teorth/optimizationproblems](https://github.com/teorth/optimizationproblems) | [#251](https://github.com/teorth/optimizationproblems/pull/251) | bug fix | C42: upper bound 0.6888863712* for Turan's pure power-sum constant (unrefereed) | merged 2026-10-26 |
 | [teorth/optimizationproblems](https://github.com/teorth/optimizationproblems) | [#258](https://github.com/teorth/optimizationproblems/pull/258) | bug fix | C44: upper bound 4.3576549226* via a degree-three local-weight cap (unrefereed) | merged 2026-10-26 |
 | [teorth/optimizationproblems](https://github.com/teorth/optimizationproblems) | [#259](https://github.com/teorth/optimizationproblems/pull/259) | bug fix | C70: finite lower bound 1.20194336* and cube-ball limit exp(1/(2e)) (unrefereed) | merged 2026-10-26 |
-| [teorth/optimizationproblems](https://github.com/teorth/optimizationproblems) | [#294](https://github.com/teorth/optimizationproblems/pull/294) | bug fix | C44: candidate upper bound 1.9916994577* with R4 = 22, R6 <= 107 and R7 <= 227 (unrefereed) | open, 1 reply |
+| [teorth/optimizationproblems](https://github.com/teorth/optimizationproblems) | [#294](https://github.com/teorth/optimizationproblems/pull/294) | bug fix | C44: candidate upper bound 1.9916994577* with R4 = 22, R6 <= 107 and R7 <= 227 (unrefereed) | merged 2026-11-29 |
 | [teorth/optimizationproblems](https://github.com/teorth/optimizationproblems) | [#298](https://github.com/teorth/optimizationproblems/pull/298) | bug fix | C86: upper bound 1.8054939963* with a refined rational density (unrefereed; AI-checked, no human review) | open, 3 replies |
 | [teorth/optimizationproblems](https://github.com/teorth/optimizationproblems) | [#299](https://github.com/teorth/optimizationproblems/pull/299) | bug fix | C68: candidate lower bound 0.447* via a contact-row moment lemma (unrefereed) | open, 2 replies |
 | [teorth/optimizationproblems](https://github.com/teorth/optimizationproblems) | [#300](https://github.com/teorth/optimizationproblems/pull/300) | bug fix | C10a: record Heilman-Jones-Malavolta 1.773 and Peng 1.77987164 (not my bounds) | merged 2026-11-22 |
 | [teorth/optimizationproblems](https://github.com/teorth/optimizationproblems) | [#301](https://github.com/teorth/optimizationproblems/pull/301) | bug fix | C82: upper bound 0.253091834* with new degree-44 denominators (unrefereed) | closed |
 | [teorth/optimizationproblems](https://github.com/teorth/optimizationproblems) | [#305](https://github.com/teorth/optimizationproblems/pull/305) | bug fix | 42a: upper bound 0.6863607950* on Bakeas's Theorem A (unrefereed) | closed |
-| [teorth/optimizationproblems](https://github.com/teorth/optimizationproblems) | [#306](https://github.com/teorth/optimizationproblems/pull/306) | bug fix | 91a: lower bound 0.265988* by canonical alignments, forbidden words and Walsh statistics (unrefereed) | open, 1 reply |
+| [teorth/optimizationproblems](https://github.com/teorth/optimizationproblems) | [#306](https://github.com/teorth/optimizationproblems/pull/306) | bug fix | 91a: lower bound 0.265988* by canonical alignments, forbidden words and Walsh statistics (unrefereed) | merged 2026-11-29 |
 | [teorth/optimizationproblems](https://github.com/teorth/optimizationproblems) | [#307](https://github.com/teorth/optimizationproblems/pull/307) | bug fix | 89b: upper bound 0.001648970526* by a binary Cayley step graphon (unrefereed) | merged 2026-11-23 |
 | [teorth/optimizationproblems](https://github.com/teorth/optimizationproblems) | [#308](https://github.com/teorth/optimizationproblems/pull/308) | bug fix | 89c: lower bound 0.000033123924116* by exact flag-algebra certificates (unrefereed) | merged 2026-11-23 |
 | [teorth/optimizationproblems](https://github.com/teorth/optimizationproblems) | [#310](https://github.com/teorth/optimizationproblems/pull/310) | bug fix | 42a: explicit value 1/2 + 2^-4096* for Biró's strict lower bound (unrefereed) | merged 2026-11-23 |
 | [teorth/optimizationproblems](https://github.com/teorth/optimizationproblems) | [#311](https://github.com/teorth/optimizationproblems/pull/311) | bug fix | C57c: record Wikström's bounds and a candidate unrefereed 0.61230* lower bound | merged 2026-11-22 |
-| [teorth/optimizationproblems](https://github.com/teorth/optimizationproblems) | [#317](https://github.com/teorth/optimizationproblems/pull/317) | bug fix | C30: add candidate 10.42* lower bound conditional on Norton v3 (stacked on #313) | open, 3 replies |
+| [teorth/optimizationproblems](https://github.com/teorth/optimizationproblems) | [#317](https://github.com/teorth/optimizationproblems/pull/317) | bug fix | C30: add candidate 10.42* lower bound conditional on Norton v3 (stacked on #313) | merged 2026-11-29 |
 | [teorth/optimizationproblems](https://github.com/teorth/optimizationproblems) | [#321](https://github.com/teorth/optimizationproblems/pull/321) | bug fix | C47: record Tomar's bounds and a candidate unrefereed 1.70311* lower bound | open, 2 replies |
 | [teorth/optimizationproblems](https://github.com/teorth/optimizationproblems) | [#324](https://github.com/teorth/optimizationproblems/pull/324) | bug fix | C22b: candidate unrefereed upper bound 7.090412* via unequal superhelices | closed |
-| [teorth/optimizationproblems](https://github.com/teorth/optimizationproblems) | [#328](https://github.com/teorth/optimizationproblems/pull/328) | bug fix | C38: add candidate unrefereed 2.6275696* lower bound from span-18 bridges | open, 1 reply |
+| [teorth/optimizationproblems](https://github.com/teorth/optimizationproblems) | [#328](https://github.com/teorth/optimizationproblems/pull/328) | bug fix | C38: add candidate unrefereed 2.6275696* lower bound from span-18 bridges | merged 2026-11-29 |
 | [teorth/optimizationproblems](https://github.com/teorth/optimizationproblems) | [#330](https://github.com/teorth/optimizationproblems/pull/330) | bug fix | C82: candidate upper bound 0.2519696460* from a joint degree-104 certificate built on #280 v3, v4 and v5 (unrefereed) | open, 5 replies |
-| [teorth/optimizationproblems](https://github.com/teorth/optimizationproblems) | [#347](https://github.com/teorth/optimizationproblems/pull/347) | bug fix | C22b: candidate limiting bound 7.087559024* (stacked on #342) | open, 1 reply |
+| [teorth/optimizationproblems](https://github.com/teorth/optimizationproblems) | [#347](https://github.com/teorth/optimizationproblems/pull/347) | bug fix | C22b: candidate limiting bound 7.087559024* (stacked on #342) | merged 2026-11-29 |
 | [teorth/optimizationproblems](https://github.com/teorth/optimizationproblems) | [#350](https://github.com/teorth/optimizationproblems/pull/350) | bug fix | C47: candidate lower bound 1.7055913150* (stacked on #341) | open, 3 replies |
 | [teorth/optimizationproblems](https://github.com/teorth/optimizationproblems) | [#370](https://github.com/teorth/optimizationproblems/pull/370) | bug fix | 49a: candidate lower bound 1.5678643* from a 252303-set two-pendant block (Koshta's block, 21 sets replaced by 32) | open, 5 replies |
 | [teorth/optimizationproblems](https://github.com/teorth/optimizationproblems) | [#373](https://github.com/teorth/optimizationproblems/pull/373) | bug fix | 8a: C8 = 2/log γ_1, a corollary of OpenAI's 7/8 quasi-Riemann hypothesis | merged 2026-11-22 |
