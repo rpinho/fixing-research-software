@@ -266,3 +266,4 @@ biodatageeks/datafusion-bio-formats	279	biology	bug fix	GFF pushed start filters
 biodatageeks/datafusion-bio-formats	280	biology	bug fix	GFF attribute values left %25 and other escapes undecoded
 mdshw5/pyfaidx	273	biology	bug fix	CRLF FASTA with a blank line after each record failed to index
 mdshw5/pyfaidx	274	biology	bug fix	record[-N:] raised FetchError when N is longer than the record
+mdshw5/pyfaidx	275	biology	bug fix	faidx -m with no -s raised TypeError instead of masking with N
