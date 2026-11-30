@@ -264,3 +264,5 @@ mdshw5/pyfaidx	272	biology	bug fix	FastaVariant.get_spliced_seq returned the ref
 biodatageeks/polars-bio	528	biology	bug fix	scan_gff lost an earlier filter (and computed values) on a second select
 biodatageeks/datafusion-bio-formats	279	biology	bug fix	GFF pushed start filters compared 0-based queries to 1-based starts (silently dropped rows); start/end IN lists dropped every row
 biodatageeks/datafusion-bio-formats	280	biology	bug fix	GFF attribute values left %25 and other escapes undecoded
+mdshw5/pyfaidx	273	biology	bug fix	CRLF FASTA with a blank line after each record failed to index
+mdshw5/pyfaidx	274	biology	bug fix	record[-N:] raised FetchError when N is longer than the record
