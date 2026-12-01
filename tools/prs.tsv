@@ -269,3 +269,4 @@ mdshw5/pyfaidx	274	biology	bug fix	record[-N:] raised FetchError when N is longe
 mdshw5/pyfaidx	275	biology	bug fix	faidx -m with no -s raised TypeError instead of masking with N
 MultiQC/MultiQC	3771	biology	bug fix	Picard MarkDuplicates: combine all libraries when a histogram follows
 mdshw5/pyfaidx	276	biology	bug fix	Fix BGZF .gzi check when fsspec has no mtime
+daler/pybedtools	441	biology	bug fix	Fix swapped name, score, and strand on SAM/BAM Interval objects
