@@ -267,3 +267,5 @@ biodatageeks/datafusion-bio-formats	280	biology	bug fix	GFF attribute values lef
 mdshw5/pyfaidx	273	biology	bug fix	CRLF FASTA with a blank line after each record failed to index
 mdshw5/pyfaidx	274	biology	bug fix	record[-N:] raised FetchError when N is longer than the record
 mdshw5/pyfaidx	275	biology	bug fix	faidx -m with no -s raised TypeError instead of masking with N
+MultiQC/MultiQC	3771	biology	bug fix	Picard MarkDuplicates: combine all libraries when a histogram follows
+mdshw5/pyfaidx	276	biology	bug fix	Fix BGZF .gzi check when fsspec has no mtime
