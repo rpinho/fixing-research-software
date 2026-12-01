@@ -273,3 +273,4 @@ daler/pybedtools	441	biology	bug fix	Fix swapped name, score, and strand on SAM/
 brentp/cyvcf2	345	biology	bug fix	Unpack BCF_UN_FMT before reading Variant.FORMAT with lazy=True
 MultiQC/MultiQC	3772	biology	bug fix	Cutadapt: sum all error bins in JSON trimmed-length histograms
 California-Planet-Search/radvel	469	physics and astronomy	bug fix	Wrap phase difference and accept finite in SecondaryEclipsePrior
+Quandela/Perceval	814	physics and astronomy	bug fix	Fix transposed 2-mode transition matrix in MPSBackend
