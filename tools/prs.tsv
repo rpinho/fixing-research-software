@@ -274,3 +274,7 @@ brentp/cyvcf2	345	biology	bug fix	Unpack BCF_UN_FMT before reading Variant.FORMA
 MultiQC/MultiQC	3772	biology	bug fix	Cutadapt: sum all error bins in JSON trimmed-length histograms
 California-Planet-Search/radvel	469	physics and astronomy	bug fix	Wrap phase difference and accept finite in SecondaryEclipsePrior
 Quandela/Perceval	814	physics and astronomy	bug fix	Fix transposed 2-mode transition matrix in MPSBackend
+daler/pybedtools	442	biology	bug fix	Fix dropped first intron, 3' UTR, and unsorted UCSC bins in BedTool.introns()
+brentp/cyvcf2	346	biology	bug fix	Validate header FILTER IDs in Variant.FILTER setter (fixes #177)
+California-Planet-Search/radvel	470	physics and astronomy	bug fix	Catch np.linalg.LinAlgError in GPLikelihood.logprob for NumPy >= 2.4
+Quandela/Perceval	815	physics and astronomy	bug fix	Merge all overlapping mode blocks in simplify() _update_adjacent
