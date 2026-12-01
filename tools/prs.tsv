@@ -270,3 +270,4 @@ mdshw5/pyfaidx	275	biology	bug fix	faidx -m with no -s raised TypeError instead 
 MultiQC/MultiQC	3771	biology	bug fix	Picard MarkDuplicates: combine all libraries when a histogram follows
 mdshw5/pyfaidx	276	biology	bug fix	Fix BGZF .gzi check when fsspec has no mtime
 daler/pybedtools	441	biology	bug fix	Fix swapped name, score, and strand on SAM/BAM Interval objects
+brentp/cyvcf2	345	biology	bug fix	Unpack BCF_UN_FMT before reading Variant.FORMAT with lazy=True
