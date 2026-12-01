@@ -278,3 +278,18 @@ daler/pybedtools	442	biology	bug fix	Fix dropped first intron, 3' UTR, and unsor
 brentp/cyvcf2	346	biology	bug fix	Validate header FILTER IDs in Variant.FILTER setter (fixes #177)
 California-Planet-Search/radvel	470	physics and astronomy	bug fix	Catch np.linalg.LinAlgError in GPLikelihood.logprob for NumPy >= 2.4
 Quandela/Perceval	815	physics and astronomy	bug fix	Merge all overlapping mode blocks in simplify() _update_adjacent
+mdshw5/pyfaidx	277	biology	bug fix	Fix reversed slices returning bases with read_ahead
+mdshw5/pyfaidx	278	biology	bug fix	Fix get_spliced_seq with as_raw=True
+brentp/cyvcf2	348	biology	bug fix	Fix deleted INFO tags and new Flags in memory
+brentp/cyvcf2	349	biology	bug fix	Fix set_index() with a .csi index for a .vcf.gz
+MultiQC/MultiQC	3774	biology	bug fix	Picard RrbsSummaryMetrics: plot the non-CpG converted base count
+MultiQC/MultiQC	3775	biology	bug fix	Bcftools: keep known and novel sets separate with --split-by-ID
+MultiQC/MultiQC	3776	biology	bug fix	STAR: use the exact unmapped read counts when the log has them
+California-Planet-Search/radvel	472	physics and astronomy	bug fix	Fix to_any_basis vary flags and keep tp in 'logper tp e w logk'
+California-Planet-Search/radvel	473	physics and astronomy	bug fix	Fix the no-GP model in GP model comparison
+California-Planet-Search/radvel	474	physics and astronomy	bug fix	Compute Tz as in Ford (2006) in convergence_calculate
+daler/pybedtools	443	biology	bug fix	Fix setting name, score, or strand on short BED intervals (fixes #83)
+daler/pybedtools	444	biology	bug fix	Fix wrong lines and OSError from BedTool.tail() past 8 KB
+daler/pybedtools	445	biology	bug fix	Fix stream=True in fisher, reldist, and splitbed, and reldist(detail=False)
+Quandela/Perceval	816	physics and astronomy	bug fix	Fix wrong unitary from BS.inverse
+Quandela/Perceval	817	physics and astronomy	bug fix	Fix DelaySimulator depth when delays are linked
