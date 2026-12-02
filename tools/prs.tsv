@@ -326,3 +326,10 @@ tenpy/tenpy	804	physics and astronomy	bug fix	Add the h.c. terms in the NumPy an
 levitsky/pyteomics	250	biology	bug fix	Split MGF header fields at the first equals sign
 levitsky/pyteomics	251	biology	bug fix	Write ion annotations with write_ions=True in the NumPy MGF writer
 levitsky/pyteomics	252	biology	bug fix	Use ion_type with composition input in calculate_mass and Composition.mass
+Quandela/Perceval	820	physics and astronomy	bug fix	Fix the Hermiticity check for complex density matrices
+Quandela/Perceval	821	physics and astronomy	bug fix	Allocate the state vector in the given Fock basis in DensityMatrix
+Quandela/Perceval	822	physics and astronomy	bug fix	Read the polarization flag and name in circuit archives
+sourmash-bio/sourmash	4031	general tools	bug fix	Keep the rows of every CSV file in sig ingest --csv
+sourmash-bio/sourmash	4032	general tools	bug fix	Report sig overlap for num sketches with abundance
+pycompression/xopen	189	general tools	bug fix	Flush the caller's file object before starting the compressor
+pycompression/xopen	190	general tools	bug fix	Read past a short peek when detecting the format of a seekable stream
