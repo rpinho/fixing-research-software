@@ -293,3 +293,4 @@ daler/pybedtools	444	biology	bug fix	Fix wrong lines and OSError from BedTool.ta
 daler/pybedtools	445	biology	bug fix	Fix stream=True in fisher, reldist, and splitbed, and reldist(detail=False)
 Quandela/Perceval	816	physics and astronomy	bug fix	Fix wrong unitary from BS.inverse
 Quandela/Perceval	817	physics and astronomy	bug fix	Fix DelaySimulator depth when delays are linked
+biodatageeks/datafusion-bio-formats	281	biology	bug fix	fix(gff): use the record phase in pushed filters
