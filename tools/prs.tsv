@@ -301,3 +301,7 @@ mdshw5/pyfaidx	281	biology	bug fix	Fix gc_iupac for N and the three-base codes
 nextstrain/augur	2079	biology	bug fix	curate format-dates: accept native date cells in Excel and OpenOffice metadata
 nextstrain/augur	2080	biology	bug fix	curate apply-geolocation-rules: honor --case-sensitive
 nextstrain/augur	2081	biology	bug fix	curate abbreviate-authors: trim whitespace and use the default for blank authors
+MannLabs/alphadia	984	biology	bug fix	Recalculate precursor m/z for multiplexed channels
+MannLabs/alphadia	985	biology	bug fix	Train the FDR classifier on small batches
+MannLabs/alphadia	986	biology	bug fix	Fix the top-3 b-ion and y-ion correlation in Python scoring
+MannLabs/alphadia	987	biology	bug fix	Fix the Gaussian kernel width and density in the Python backend
