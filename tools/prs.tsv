@@ -316,3 +316,13 @@ MultiQC/MultiQC	3778	biology	bug fix	deepTools: keep the decimals in fragment an
 MultiQC/MultiQC	3779	biology	bug fix	Qualimap BamQC: plot insert size fractions of each sample
 MultiQC/MultiQC	3780	biology	bug fix	deepTools: show the below-MAPQ percentage in the read filtering table
 MultiQC/MultiQC	3781	biology	bug fix	HISAT2: keep the mate counts in get_module_data for paired-end samples
+openmc-dev/openmc	4264	physics and astronomy	bug fix	Include the interval width in linear-log Tabulated1D integrals
+openmc-dev/openmc	4265	physics and astronomy	bug fix	Integrate constant log-linear and 1/x log-log segments in Tabulated1D
+openmc-dev/openmc	4266	physics and astronomy	bug fix	Sample nearly flat linear-linear Tabular densities
+openmc-dev/openmc	4267	physics and astronomy	bug fix	Seed the component samplers in Mixture.sample
+tenpy/tenpy	802	physics and astronomy	bug fix	Fix leftward fermion correlations in term_correlation_function_left
+tenpy/tenpy	803	physics and astronomy	bug fix	Pick parity conservation when only Jx=0 in spin models
+tenpy/tenpy	804	physics and astronomy	bug fix	Add the h.c. terms in the NumPy and SciPy Hamiltonian exports
+levitsky/pyteomics	250	biology	bug fix	Split MGF header fields at the first equals sign
+levitsky/pyteomics	251	biology	bug fix	Write ion annotations with write_ions=True in the NumPy MGF writer
+levitsky/pyteomics	252	biology	bug fix	Use ion_type with composition input in calculate_mass and Composition.mass
