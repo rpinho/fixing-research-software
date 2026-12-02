@@ -294,3 +294,7 @@ daler/pybedtools	445	biology	bug fix	Fix stream=True in fisher, reldist, and spl
 Quandela/Perceval	816	physics and astronomy	bug fix	Fix wrong unitary from BS.inverse
 Quandela/Perceval	817	physics and astronomy	bug fix	Fix DelaySimulator depth when delays are linked
 biodatageeks/datafusion-bio-formats	281	biology	bug fix	fix(gff): use the record phase in pushed filters
+Quandela/Perceval	818	physics and astronomy	bug fix	Fix TomographyMLE hanging and its gradient
+mdshw5/pyfaidx	279	biology	bug fix	Don't build BGZF indexes with build_index=False
+mdshw5/pyfaidx	280	biology	bug fix	Use the read lock for long_name
+mdshw5/pyfaidx	281	biology	bug fix	Fix gc_iupac for N and the three-base codes
