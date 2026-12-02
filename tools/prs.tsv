@@ -305,3 +305,7 @@ MannLabs/alphadia	984	biology	bug fix	Recalculate precursor m/z for multiplexed 
 MannLabs/alphadia	985	biology	bug fix	Train the FDR classifier on small batches
 MannLabs/alphadia	986	biology	bug fix	Fix the top-3 b-ion and y-ion correlation in Python scoring
 MannLabs/alphadia	987	biology	bug fix	Fix the Gaussian kernel width and density in the Python backend
+adrn/gala	698	physics and astronomy	bug fix	Keep Leapfrog and Ruth4 particles at the same step
+adrn/gala	699	physics and astronomy	bug fix	Use the inverse rotation from Pal13Shipp20 to ICRS
+adrn/gala	700	physics and astronomy	bug fix	Keep the source frame when transforming proper motion covariance
+adrn/gala	701	physics and astronomy	bug fix	Keep a potential's origin in place when changing units
