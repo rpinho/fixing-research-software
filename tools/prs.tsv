@@ -338,3 +338,6 @@ bioio-devs/bioio	245	biology	bug fix	bugfix/padded-axis-selections
 healpy/healpy	1171	physics and astronomy	bug fix	Pick a PIXEL column type that holds the largest pixel in partial-sky write_map
 healpy/healpy	1172	physics and astronomy	bug fix	Fix default FITS rows for valid RING resolutions in write_map
 healpy/healpy	1173	physics and astronomy	bug fix	Include the last batch of pixels in fit and remove monopole/dipole
+mdshw5/pyfaidx	284	biology	bug fix	Mask the record selected by the header function
+mdshw5/pyfaidx	285	biology	bug fix	Protect the input FASTA when splitting records
+bioio-devs/bioio	246	biology	bug fix	bugfix/open-single-array-scene-list
