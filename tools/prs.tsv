@@ -309,3 +309,10 @@ adrn/gala	698	physics and astronomy	bug fix	Keep Leapfrog and Ruth4 particles at
 adrn/gala	699	physics and astronomy	bug fix	Use the inverse rotation from Pal13Shipp20 to ICRS
 adrn/gala	700	physics and astronomy	bug fix	Keep the source frame when transforming proper motion covariance
 adrn/gala	701	physics and astronomy	bug fix	Keep a potential's origin in place when changing units
+mdshw5/pyfaidx	282	biology	bug fix	Hold the read lock for read_ahead hits
+mdshw5/pyfaidx	283	biology	bug fix	Rebuild the index when fsspec gives an integer mtime
+brentp/cyvcf2	350	biology	bug fix	Refresh cached genotype and FORMAT arrays when you update a Variant
+MultiQC/MultiQC	3778	biology	bug fix	deepTools: keep the decimals in fragment and read length statistics
+MultiQC/MultiQC	3779	biology	bug fix	Qualimap BamQC: plot insert size fractions of each sample
+MultiQC/MultiQC	3780	biology	bug fix	deepTools: show the below-MAPQ percentage in the read filtering table
+MultiQC/MultiQC	3781	biology	bug fix	HISAT2: keep the mate counts in get_module_data for paired-end samples
