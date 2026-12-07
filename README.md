@@ -30,7 +30,7 @@ Minor defects are included in the confirmed counts. Reports preserve the limits 
 Every pull request I opened on someone else's research code, rendered from the GitHub API by `tools/render_prs.py` and refreshed daily. Bug fixes were confirmed by a referee from a different model family, with a test that fails before the fix; speedups were checked for identical outputs. "Replies" counts maintainers' comments and reviews, not bots.
 
 <!-- auto:prs -->
-342 PRs to 83 repositories: 132 merged, 155 open, 55 closed.
+342 PRs to 83 repositories: 133 merged, 154 open, 55 closed.
 
 ### Biology
 
@@ -221,7 +221,7 @@ Every pull request I opened on someone else's research code, rendered from the G
 
 ### Physics and astronomy
 
-84 PRs to 14 repositories: 35 merged, 43 open, 6 closed.
+84 PRs to 14 repositories: 36 merged, 42 open, 6 closed.
 
 | Repo | PR | Type | What it does | Status |
 | --- | --- | --- | --- | --- |
@@ -301,7 +301,7 @@ Every pull request I opened on someone else's research code, rendered from the G
 | [openmc-dev/openmc](https://github.com/openmc-dev/openmc) | [#4266](https://github.com/openmc-dev/openmc/pull/4266) | bug fix | Sample nearly flat linear-linear Tabular densities | open |
 | [openmc-dev/openmc](https://github.com/openmc-dev/openmc) | [#4267](https://github.com/openmc-dev/openmc/pull/4267) | bug fix | Seed the component samplers in Mixture.sample | open |
 | [tenpy/tenpy](https://github.com/tenpy/tenpy) | [#802](https://github.com/tenpy/tenpy/pull/802) | bug fix | Fix leftward fermion correlations in term_correlation_function_left | open |
-| [tenpy/tenpy](https://github.com/tenpy/tenpy) | [#803](https://github.com/tenpy/tenpy/pull/803) | bug fix | Pick parity conservation when only Jx=0 in spin models | open, 1 reply |
+| [tenpy/tenpy](https://github.com/tenpy/tenpy) | [#803](https://github.com/tenpy/tenpy/pull/803) | bug fix | Pick parity conservation when only Jx=0 in spin models | merged 2026-12-06 |
 | [tenpy/tenpy](https://github.com/tenpy/tenpy) | [#804](https://github.com/tenpy/tenpy/pull/804) | bug fix | Add the h.c. terms in the NumPy and SciPy Hamiltonian exports | merged 2026-12-02 |
 | [Quandela/Perceval](https://github.com/Quandela/Perceval) | [#820](https://github.com/Quandela/Perceval/pull/820) | bug fix | Fix the Hermiticity check for complex density matrices | merged 2026-12-04 |
 | [Quandela/Perceval](https://github.com/Quandela/Perceval) | [#821](https://github.com/Quandela/Perceval/pull/821) | bug fix | Allocate the state vector in the given Fock basis in DensityMatrix | merged 2026-12-04 |
