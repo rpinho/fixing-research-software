@@ -30,11 +30,11 @@ Minor defects are included in the confirmed counts. Reports preserve the limits 
 Every pull request I opened on someone else's research code, rendered from the GitHub API by `tools/render_prs.py` and refreshed daily. Bug fixes were confirmed by a referee from a different model family, with a test that fails before the fix; speedups were checked for identical outputs. "Replies" counts maintainers' comments and reviews, not bots.
 
 <!-- auto:prs -->
-342 PRs to 83 repositories: 133 merged, 154 open, 55 closed.
+342 PRs to 83 repositories: 141 merged, 146 open, 55 closed.
 
 ### Biology
 
-180 PRs to 52 repositories: 72 merged, 84 open, 24 closed.
+180 PRs to 52 repositories: 74 merged, 82 open, 24 closed.
 
 | Repo | PR | Type | What it does | Status |
 | --- | --- | --- | --- | --- |
@@ -62,8 +62,8 @@ Every pull request I opened on someone else's research code, rendered from the G
 | [daler/pybedtools](https://github.com/daler/pybedtools) | [#436](https://github.com/daler/pybedtools/pull/436) | bug fix | accept pathlib paths in intersection database lists | merged 2026-11-28 |
 | [daler/pybedtools](https://github.com/daler/pybedtools) | [#437](https://github.com/daler/pybedtools/pull/437) | bug fix | preserve mate position 1 when iterating over BAM | merged 2026-11-28 |
 | [daler/pybedtools](https://github.com/daler/pybedtools) | [#438](https://github.com/daler/pybedtools/pull/438) | speedup | count BAM and CRAM records without converting intervals | merged 2026-11-28 |
-| [deeptools/deepTools](https://github.com/deeptools/deepTools) | [#1502](https://github.com/deeptools/deepTools/pull/1502) | bug fix | fix: keep computeMatrix groups distinct when filenames match | open |
-| [deeptools/deepTools](https://github.com/deeptools/deepTools) | [#1503](https://github.com/deeptools/deepTools/pull/1503) | bug fix | fix: apply zero thresholds in computeMatrix | open |
+| [deeptools/deepTools](https://github.com/deeptools/deepTools) | [#1502](https://github.com/deeptools/deepTools/pull/1502) | bug fix | fix: keep computeMatrix groups distinct when filenames match | merged 2026-12-08 |
+| [deeptools/deepTools](https://github.com/deeptools/deepTools) | [#1503](https://github.com/deeptools/deepTools/pull/1503) | bug fix | fix: apply zero thresholds in computeMatrix | merged 2026-12-09 |
 | [deeptools/deepTools](https://github.com/deeptools/deepTools) | [#1504](https://github.com/deeptools/deepTools/pull/1504) | bug fix | fix: score singleton and two-row heatmap clusters correctly | open |
 | [deeptools/deepTools](https://github.com/deeptools/deepTools) | [#1505](https://github.com/deeptools/deepTools/pull/1505) | bug fix | fix: preserve missing signal when clustering heatmaps | open |
 | [deeptools/deepTools](https://github.com/deeptools/deepTools) | [#1506](https://github.com/deeptools/deepTools/pull/1506) | bug fix | fix: write final zero-valued bigwigCompare intervals | open |
@@ -116,7 +116,7 @@ Every pull request I opened on someone else's research code, rendered from the G
 | [pyranges/pyranges1](https://github.com/pyranges/pyranges1) | [#217](https://github.com/pyranges/pyranges1/pull/217) | bug fix | Preserve VCF filter status | open |
 | [pysam-developers/pysam](https://github.com/pysam-developers/pysam) | [#1431](https://github.com/pysam-developers/pysam/pull/1431) | bug fix | Allow VariantRecord POS=0 (start=-1), as used for telomeres | open |
 | [scikit-bio/scikit-bio](https://github.com/scikit-bio/scikit-bio) | [#2676](https://github.com/scikit-bio/scikit-bio/pull/2676) | speedup | PERF: slice positions from stacked bytes in TabularMSA.iter_positions | merged 2026-12-02 |
-| [scikit-bio/scikit-bio](https://github.com/scikit-bio/scikit-bio) | [#2677](https://github.com/scikit-bio/scikit-bio/pull/2677) | bug fix | BUG: accept a sparse basis in ilr and ilr_inv | open |
+| [scikit-bio/scikit-bio](https://github.com/scikit-bio/scikit-bio) | [#2677](https://github.com/scikit-bio/scikit-bio/pull/2677) | bug fix | BUG: accept a sparse basis in ilr and ilr_inv | open, 1 reply |
 | [scikit-bio/scikit-bio](https://github.com/scikit-bio/scikit-bio) | [#2678](https://github.com/scikit-bio/scikit-bio/pull/2678) | bug fix | BUG: drop gap columns across all sequences in AlignPath.to_indices | merged 2026-12-02 |
 | [scikit-bio/scikit-bio](https://github.com/scikit-bio/scikit-bio) | [#2679](https://github.com/scikit-bio/scikit-bio/pull/2679) | bug fix | BUG: update stored IDs in OrdinationResults.rename | closed |
 | [scikit-bio/scikit-bio](https://github.com/scikit-bio/scikit-bio) | [#2680](https://github.com/scikit-bio/scikit-bio/pull/2680) | bug fix | BUG: treat missing lengths as zero while climbing in root_at_midpoint | merged 2026-12-01 |
@@ -144,14 +144,14 @@ Every pull request I opened on someone else's research code, rendered from the G
 | [pymzml/pymzML](https://github.com/pymzml/pymzML) | [#420](https://github.com/pymzml/pymzML/pull/420) | bug fix | Iterating a Reader after run[id] no longer raises ParseError | merged 2026-12-04 |
 | [nf-core/tools](https://github.com/nf-core/tools) | [#4642](https://github.com/nf-core/tools/pull/4642) | bug fix | Fix offline and --no-pull handling in component and pipeline linting (#4613, #4584) | open |
 | [bioio-devs/bioio-base](https://github.com/bioio-devs/bioio-base) | [#90](https://github.com/bioio-devs/bioio-base/pull/90) | bug fix | Percent-encode spaces and non-ASCII characters in HTTP(S) URL paths in pathlike_to_fs | closed |
-| [whitews/FlowKit](https://github.com/whitews/FlowKit) | [#287](https://github.com/whitews/FlowKit/pull/287) | bug fix | Support 1-based numeric channel indices in FCS $SPILLOVER/$SPILL headers (#264) | open |
+| [whitews/FlowKit](https://github.com/whitews/FlowKit) | [#287](https://github.com/whitews/FlowKit/pull/287) | bug fix | Support 1-based numeric channel indices in FCS $SPILLOVER/$SPILL headers (#264) | open, 1 reply |
 | [CompOmics/psm_utils](https://github.com/CompOmics/psm_utils) | [#156](https://github.com/CompOmics/psm_utils/pull/156) | bug fix | Map MaxQuant modification labels to ProForma tags in MSMSReader (#138) | open |
 | [bioio-devs/bioio-ome-tiff](https://github.com/bioio-devs/bioio-ome-tiff) | [#59](https://github.com/bioio-devs/bioio-ome-tiff/pull/59) | bug fix | Use native TIFF tile/strip dask chunks without open file handles (#43) | closed |
 | [CompOmics/deeplc](https://github.com/CompOmics/deeplc) | [#139](https://github.com/CompOmics/deeplc/pull/139) | bug fix | Make CPU predictions thread-count invariant and floor nonnegative linear fallback (#136) | merged 2026-11-29 |
 | [CompOmics/ms2rescore](https://github.com/CompOmics/ms2rescore) | [#284](https://github.com/CompOmics/ms2rescore/pull/284) | bug fix | Handle missing Precursor (None) in spectrum parsing, annotation, and MS2PIP features (#280) | open |
 | [laminlabs/lamindb-setup](https://github.com/laminlabs/lamindb-setup) | [#1448](https://github.com/laminlabs/lamindb-setup/pull/1448) | bug fix | Resolve symlinked cache roots in cache containment and set_cache_dir (lamindb#4045) | merged 2026-12-03 |
-| [laminlabs/bionty](https://github.com/laminlabs/bionty) | [#399](https://github.com/laminlabs/bionty/pull/399) | bug fix | Infer organism and source for Protein.from_source(uniprotkb_id=...) (#392) | open |
-| [open2c/pairtools](https://github.com/open2c/pairtools) | [#288](https://github.com/open2c/pairtools/pull/288) | bug fix | Initialize AlignedSegment in makeAlignedSegmentPairtoolized and handle missing SEQ (#281) | open |
+| [laminlabs/bionty](https://github.com/laminlabs/bionty) | [#399](https://github.com/laminlabs/bionty/pull/399) | bug fix | Infer organism and source for Protein.from_source(uniprotkb_id=...) (#392) | open, 1 reply |
+| [open2c/pairtools](https://github.com/open2c/pairtools) | [#288](https://github.com/open2c/pairtools/pull/288) | bug fix | Initialize AlignedSegment in makeAlignedSegmentPairtoolized and handle missing SEQ (#281) | open, 1 reply |
 | [open2c/pairtools](https://github.com/open2c/pairtools) | [#289](https://github.com/open2c/pairtools/pull/289) | bug fix | Fix pairtools select column indexing with --remove-columns and AST condition binding (#279) | open |
 | [MannLabs/alphadia](https://github.com/MannLabs/alphadia) | [#976](https://github.com/MannLabs/alphadia/pull/976) | bug fix | Fix target-decoy master protein leakage in heuristic protein grouping (grouping.py) | merged 2026-12-01 |
 | [BioPandas/biopandas](https://github.com/BioPandas/biopandas) | [#172](https://github.com/BioPandas/biopandas/pull/172) | bug fix | Preserve insertion codes, alt_loc, formal charges, and encounter-order chain offsets in convert_to_pandas_pdb | open |
@@ -184,7 +184,7 @@ Every pull request I opened on someone else's research code, rendered from the G
 | [brentp/cyvcf2](https://github.com/brentp/cyvcf2) | [#346](https://github.com/brentp/cyvcf2/pull/346) | bug fix | Validate header FILTER IDs in Variant.FILTER setter (fixes #177) | open |
 | [mdshw5/pyfaidx](https://github.com/mdshw5/pyfaidx) | [#277](https://github.com/mdshw5/pyfaidx/pull/277) | bug fix | Fix reversed slices returning bases with read_ahead | merged 2026-12-02 |
 | [mdshw5/pyfaidx](https://github.com/mdshw5/pyfaidx) | [#278](https://github.com/mdshw5/pyfaidx/pull/278) | bug fix | Fix get_spliced_seq with as_raw=True | merged 2026-12-02 |
-| [brentp/cyvcf2](https://github.com/brentp/cyvcf2) | [#348](https://github.com/brentp/cyvcf2/pull/348) | bug fix | Fix deleted INFO tags and new Flags in memory | open |
+| [brentp/cyvcf2](https://github.com/brentp/cyvcf2) | [#348](https://github.com/brentp/cyvcf2/pull/348) | bug fix | Fix deleted INFO tags and new Flags in memory | open, 1 reply |
 | [brentp/cyvcf2](https://github.com/brentp/cyvcf2) | [#349](https://github.com/brentp/cyvcf2/pull/349) | bug fix | Fix set_index() with a .csi index for a .vcf.gz | open |
 | [MultiQC/MultiQC](https://github.com/MultiQC/MultiQC) | [#3774](https://github.com/MultiQC/MultiQC/pull/3774) | bug fix | Picard RrbsSummaryMetrics: plot the non-CpG converted base count | open |
 | [MultiQC/MultiQC](https://github.com/MultiQC/MultiQC) | [#3775](https://github.com/MultiQC/MultiQC/pull/3775) | bug fix | Bcftools: keep known and novel sets separate with --split-by-ID | open |
@@ -221,7 +221,7 @@ Every pull request I opened on someone else's research code, rendered from the G
 
 ### Physics and astronomy
 
-84 PRs to 14 repositories: 36 merged, 42 open, 6 closed.
+84 PRs to 14 repositories: 42 merged, 36 open, 6 closed.
 
 | Repo | PR | Type | What it does | Status |
 | --- | --- | --- | --- | --- |
@@ -252,7 +252,7 @@ Every pull request I opened on someone else's research code, rendered from the G
 | [joshspeagle/dynesty](https://github.com/joshspeagle/dynesty) | [#529](https://github.com/joshspeagle/dynesty/pull/529) | bug fix | fix iteration count for stopped merged runs | open, 1 reply |
 | [joshspeagle/dynesty](https://github.com/joshspeagle/dynesty) | [#530](https://github.com/joshspeagle/dynesty/pull/530) | bug fix | fix information for zero reweighting factors | open |
 | [joshspeagle/dynesty](https://github.com/joshspeagle/dynesty) | [#531](https://github.com/joshspeagle/dynesty/pull/531) | bug fix | fix strand IDs when merging independent runs | open |
-| [lightkurve/lightkurve](https://github.com/lightkurve/lightkurve) | [#1595](https://github.com/lightkurve/lightkurve/pull/1595) | bug fix | Fixed local FITS time units for reordered columns | open |
+| [lightkurve/lightkurve](https://github.com/lightkurve/lightkurve) | [#1595](https://github.com/lightkurve/lightkurve/pull/1595) | bug fix | Fixed local FITS time units for reordered columns | open, 1 reply |
 | [lightkurve/lightkurve](https://github.com/lightkurve/lightkurve) | [#1596](https://github.com/lightkurve/lightkurve/pull/1596) | bug fix | Fixed stitching light curves with different time formats | open |
 | [LSSTDESC/CCL](https://github.com/LSSTDESC/CCL) | [#1329](https://github.com/LSSTDESC/CCL/pull/1329) | bug fix | Reject negative neutrino masses | open |
 | [LSSTDESC/CCL](https://github.com/LSSTDESC/CCL) | [#1330](https://github.com/LSSTDESC/CCL/pull/1330) | bug fix | Fix comoving volume in curved cosmologies | open |
@@ -282,13 +282,13 @@ Every pull request I opened on someone else's research code, rendered from the G
 | [adrn/gala](https://github.com/adrn/gala) | [#690](https://github.com/adrn/gala/pull/690) | bug fix | Use yaml.safe_load/safe_dump for potential YAML and orbit HDF5 I/O (#687) | open |
 | [tenpy/tenpy](https://github.com/tenpy/tenpy) | [#796](https://github.com/tenpy/tenpy/pull/796) | bug fix | Use planar leg permutations and level-separated hidden-leg restoration for fermionic DMRG (#762) | open, 2 replies |
 | [tenpy/tenpy](https://github.com/tenpy/tenpy) | [#797](https://github.com/tenpy/tenpy/pull/797) | bug fix | Preserve hidden-leg partitions in DMRG diag, matvec, and mixed_svd (#763) | open |
-| [California-Planet-Search/radvel](https://github.com/California-Planet-Search/radvel) | [#469](https://github.com/California-Planet-Search/radvel/pull/469) | bug fix | Wrap phase difference and accept finite in SecondaryEclipsePrior | open |
+| [California-Planet-Search/radvel](https://github.com/California-Planet-Search/radvel) | [#469](https://github.com/California-Planet-Search/radvel/pull/469) | bug fix | Wrap phase difference and accept finite in SecondaryEclipsePrior | merged 2026-12-07 |
 | [Quandela/Perceval](https://github.com/Quandela/Perceval) | [#814](https://github.com/Quandela/Perceval/pull/814) | bug fix | Fix transposed 2-mode transition matrix in MPSBackend | merged 2026-12-02 |
-| [California-Planet-Search/radvel](https://github.com/California-Planet-Search/radvel) | [#470](https://github.com/California-Planet-Search/radvel/pull/470) | bug fix | Catch np.linalg.LinAlgError in GPLikelihood.logprob for NumPy >= 2.4 | open |
+| [California-Planet-Search/radvel](https://github.com/California-Planet-Search/radvel) | [#470](https://github.com/California-Planet-Search/radvel/pull/470) | bug fix | Catch np.linalg.LinAlgError in GPLikelihood.logprob for NumPy >= 2.4 | merged 2026-12-07 |
 | [Quandela/Perceval](https://github.com/Quandela/Perceval) | [#815](https://github.com/Quandela/Perceval/pull/815) | bug fix | Merge all overlapping mode blocks in simplify() _update_adjacent | merged 2026-12-04 |
-| [California-Planet-Search/radvel](https://github.com/California-Planet-Search/radvel) | [#472](https://github.com/California-Planet-Search/radvel/pull/472) | bug fix | Fix to_any_basis vary flags and keep tp in 'logper tp e w logk' | open |
-| [California-Planet-Search/radvel](https://github.com/California-Planet-Search/radvel) | [#473](https://github.com/California-Planet-Search/radvel/pull/473) | bug fix | Fix the no-GP model in GP model comparison | open |
-| [California-Planet-Search/radvel](https://github.com/California-Planet-Search/radvel) | [#474](https://github.com/California-Planet-Search/radvel/pull/474) | bug fix | Compute Tz as in Ford (2006) in convergence_calculate | open |
+| [California-Planet-Search/radvel](https://github.com/California-Planet-Search/radvel) | [#472](https://github.com/California-Planet-Search/radvel/pull/472) | bug fix | Fix to_any_basis vary flags and keep tp in 'logper tp e w logk' | merged 2026-12-07 |
+| [California-Planet-Search/radvel](https://github.com/California-Planet-Search/radvel) | [#473](https://github.com/California-Planet-Search/radvel/pull/473) | bug fix | Fix the no-GP model in GP model comparison | merged 2026-12-07 |
+| [California-Planet-Search/radvel](https://github.com/California-Planet-Search/radvel) | [#474](https://github.com/California-Planet-Search/radvel/pull/474) | bug fix | Compute Tz as in Ford (2006) in convergence_calculate | merged 2026-12-07 |
 | [Quandela/Perceval](https://github.com/Quandela/Perceval) | [#816](https://github.com/Quandela/Perceval/pull/816) | bug fix | Fix wrong unitary from BS.inverse | merged 2026-12-04 |
 | [Quandela/Perceval](https://github.com/Quandela/Perceval) | [#817](https://github.com/Quandela/Perceval/pull/817) | bug fix | Fix DelaySimulator depth when delays are linked | merged 2026-12-02 |
 | [Quandela/Perceval](https://github.com/Quandela/Perceval) | [#818](https://github.com/Quandela/Perceval/pull/818) | bug fix | Fix TomographyMLE hanging and its gradient | merged 2026-12-02 |
@@ -300,7 +300,7 @@ Every pull request I opened on someone else's research code, rendered from the G
 | [openmc-dev/openmc](https://github.com/openmc-dev/openmc) | [#4265](https://github.com/openmc-dev/openmc/pull/4265) | bug fix | Integrate constant log-linear and 1/x log-log segments in Tabulated1D | open |
 | [openmc-dev/openmc](https://github.com/openmc-dev/openmc) | [#4266](https://github.com/openmc-dev/openmc/pull/4266) | bug fix | Sample nearly flat linear-linear Tabular densities | open |
 | [openmc-dev/openmc](https://github.com/openmc-dev/openmc) | [#4267](https://github.com/openmc-dev/openmc/pull/4267) | bug fix | Seed the component samplers in Mixture.sample | open |
-| [tenpy/tenpy](https://github.com/tenpy/tenpy) | [#802](https://github.com/tenpy/tenpy/pull/802) | bug fix | Fix leftward fermion correlations in term_correlation_function_left | open |
+| [tenpy/tenpy](https://github.com/tenpy/tenpy) | [#802](https://github.com/tenpy/tenpy/pull/802) | bug fix | Fix leftward fermion correlations in term_correlation_function_left | merged 2026-12-07 |
 | [tenpy/tenpy](https://github.com/tenpy/tenpy) | [#803](https://github.com/tenpy/tenpy/pull/803) | bug fix | Pick parity conservation when only Jx=0 in spin models | merged 2026-12-06 |
 | [tenpy/tenpy](https://github.com/tenpy/tenpy) | [#804](https://github.com/tenpy/tenpy/pull/804) | bug fix | Add the h.c. terms in the NumPy and SciPy Hamiltonian exports | merged 2026-12-02 |
 | [Quandela/Perceval](https://github.com/Quandela/Perceval) | [#820](https://github.com/Quandela/Perceval/pull/820) | bug fix | Fix the Hermiticity check for complex density matrices | merged 2026-12-04 |
