@@ -30,11 +30,11 @@ Minor defects are included in the confirmed counts. Reports preserve the limits 
 Every pull request I opened on someone else's research code, rendered from the GitHub API by `tools/render_prs.py` and refreshed daily. Bug fixes were confirmed by a referee from a different model family, with a test that fails before the fix; speedups were checked for identical outputs. "Replies" counts maintainers' comments and reviews, not bots.
 
 <!-- auto:prs -->
-342 PRs to 83 repositories: 142 merged, 145 open, 55 closed.
+342 PRs to 83 repositories: 144 merged, 143 open, 55 closed.
 
 ### Biology
 
-180 PRs to 52 repositories: 75 merged, 81 open, 24 closed.
+180 PRs to 52 repositories: 77 merged, 79 open, 24 closed.
 
 | Repo | PR | Type | What it does | Status |
 | --- | --- | --- | --- | --- |
@@ -65,8 +65,8 @@ Every pull request I opened on someone else's research code, rendered from the G
 | [deeptools/deepTools](https://github.com/deeptools/deepTools) | [#1502](https://github.com/deeptools/deepTools/pull/1502) | bug fix | fix: keep computeMatrix groups distinct when filenames match | merged 2026-12-08 |
 | [deeptools/deepTools](https://github.com/deeptools/deepTools) | [#1503](https://github.com/deeptools/deepTools/pull/1503) | bug fix | fix: apply zero thresholds in computeMatrix | merged 2026-12-09 |
 | [deeptools/deepTools](https://github.com/deeptools/deepTools) | [#1504](https://github.com/deeptools/deepTools/pull/1504) | bug fix | fix: score singleton and two-row heatmap clusters correctly | merged 2026-12-10 |
-| [deeptools/deepTools](https://github.com/deeptools/deepTools) | [#1505](https://github.com/deeptools/deepTools/pull/1505) | bug fix | fix: preserve missing signal when clustering heatmaps | open |
-| [deeptools/deepTools](https://github.com/deeptools/deepTools) | [#1506](https://github.com/deeptools/deepTools/pull/1506) | bug fix | fix: write final zero-valued bigwigCompare intervals | open |
+| [deeptools/deepTools](https://github.com/deeptools/deepTools) | [#1505](https://github.com/deeptools/deepTools/pull/1505) | bug fix | fix: preserve missing signal when clustering heatmaps | merged 2026-12-12 |
+| [deeptools/deepTools](https://github.com/deeptools/deepTools) | [#1506](https://github.com/deeptools/deepTools/pull/1506) | bug fix | fix: write final zero-valued bigwigCompare intervals | merged 2026-12-12 |
 | [deeptools/deepTools](https://github.com/deeptools/deepTools) | [#1507](https://github.com/deeptools/deepTools/pull/1507) | speedup | perf: average bigWig coverage bins in NumPy | closed |
 | [EdisonScientific/labbench2](https://github.com/EdisonScientific/labbench2) | [#45](https://github.com/EdisonScientific/labbench2/pull/45) | bug fix | Leading-decimal answers like `.701` keep their value when graded | merged 2026-11-16 |
 | [EdisonScientific/labbench2](https://github.com/EdisonScientific/labbench2) | [#46](https://github.com/EdisonScientific/labbench2/pull/46) | bug fix | Report summaries keep metrics whose scores are all 0 | merged 2026-11-16 |
