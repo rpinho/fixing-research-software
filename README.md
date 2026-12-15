@@ -30,7 +30,7 @@ Minor defects are included in the confirmed counts. Reports preserve the limits 
 Every pull request I opened on someone else's research code, rendered from the GitHub API by `tools/render_prs.py` and refreshed daily. Bug fixes were confirmed by a referee from a different model family, with a test that fails before the fix; speedups were checked for identical outputs. "Replies" counts maintainers' comments and reviews, not bots.
 
 <!-- auto:prs -->
-342 PRs to 83 repositories: 144 merged, 143 open, 55 closed.
+342 PRs to 83 repositories: 146 merged, 141 open, 55 closed.
 
 ### Biology
 
@@ -221,7 +221,7 @@ Every pull request I opened on someone else's research code, rendered from the G
 
 ### Physics and astronomy
 
-84 PRs to 14 repositories: 42 merged, 36 open, 6 closed.
+84 PRs to 14 repositories: 44 merged, 34 open, 6 closed.
 
 | Repo | PR | Type | What it does | Status |
 | --- | --- | --- | --- | --- |
@@ -306,9 +306,9 @@ Every pull request I opened on someone else's research code, rendered from the G
 | [Quandela/Perceval](https://github.com/Quandela/Perceval) | [#820](https://github.com/Quandela/Perceval/pull/820) | bug fix | Fix the Hermiticity check for complex density matrices | merged 2026-12-04 |
 | [Quandela/Perceval](https://github.com/Quandela/Perceval) | [#821](https://github.com/Quandela/Perceval/pull/821) | bug fix | Allocate the state vector in the given Fock basis in DensityMatrix | merged 2026-12-04 |
 | [Quandela/Perceval](https://github.com/Quandela/Perceval) | [#822](https://github.com/Quandela/Perceval/pull/822) | bug fix | Read the polarization flag and name in circuit archives | merged 2026-12-04 |
-| [healpy/healpy](https://github.com/healpy/healpy) | [#1171](https://github.com/healpy/healpy/pull/1171) | bug fix | Pick a PIXEL column type that holds the largest pixel in partial-sky write_map | open |
-| [healpy/healpy](https://github.com/healpy/healpy) | [#1172](https://github.com/healpy/healpy/pull/1172) | bug fix | Fix default FITS rows for valid RING resolutions in write_map | open |
-| [healpy/healpy](https://github.com/healpy/healpy) | [#1173](https://github.com/healpy/healpy/pull/1173) | bug fix | Include the last batch of pixels in fit and remove monopole/dipole | open |
+| [healpy/healpy](https://github.com/healpy/healpy) | [#1171](https://github.com/healpy/healpy/pull/1171) | bug fix | Pick a PIXEL column type that holds the largest pixel in partial-sky write_map | merged 2026-12-15 |
+| [healpy/healpy](https://github.com/healpy/healpy) | [#1172](https://github.com/healpy/healpy/pull/1172) | bug fix | Fix default FITS rows for valid RING resolutions in write_map | merged 2026-12-15 |
+| [healpy/healpy](https://github.com/healpy/healpy) | [#1173](https://github.com/healpy/healpy/pull/1173) | bug fix | Include the last batch of pixels in fit and remove monopole/dipole | open, 1 reply |
 
 ### Materials and chemistry
 
