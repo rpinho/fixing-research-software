@@ -30,11 +30,11 @@ Minor defects are included in the confirmed counts. Reports preserve the limits 
 Every pull request I opened on someone else's research code, rendered from the GitHub API by `tools/render_prs.py` and refreshed daily. Bug fixes were confirmed by a referee from a different model family, with a test that fails before the fix; speedups were checked for identical outputs. "Replies" counts maintainers' comments and reviews, not bots.
 
 <!-- auto:prs -->
-342 PRs to 83 repositories: 146 merged, 141 open, 55 closed.
+342 PRs to 83 repositories: 149 merged, 134 open, 59 closed.
 
 ### Biology
 
-180 PRs to 52 repositories: 77 merged, 79 open, 24 closed.
+180 PRs to 52 repositories: 79 merged, 77 open, 24 closed.
 
 | Repo | PR | Type | What it does | Status |
 | --- | --- | --- | --- | --- |
@@ -178,14 +178,14 @@ Every pull request I opened on someone else's research code, rendered from the G
 | [MultiQC/MultiQC](https://github.com/MultiQC/MultiQC) | [#3771](https://github.com/MultiQC/MultiQC/pull/3771) | bug fix | Picard MarkDuplicates: combine all libraries when a histogram follows | open, 1 reply |
 | [mdshw5/pyfaidx](https://github.com/mdshw5/pyfaidx) | [#276](https://github.com/mdshw5/pyfaidx/pull/276) | bug fix | Fix BGZF .gzi check when fsspec has no mtime | merged 2026-12-01 |
 | [daler/pybedtools](https://github.com/daler/pybedtools) | [#441](https://github.com/daler/pybedtools/pull/441) | bug fix | Fix swapped name, score, and strand on SAM/BAM Interval objects | open |
-| [brentp/cyvcf2](https://github.com/brentp/cyvcf2) | [#345](https://github.com/brentp/cyvcf2/pull/345) | bug fix | Unpack BCF_UN_FMT before reading Variant.FORMAT with lazy=True | open |
+| [brentp/cyvcf2](https://github.com/brentp/cyvcf2) | [#345](https://github.com/brentp/cyvcf2/pull/345) | bug fix | Unpack BCF_UN_FMT before reading Variant.FORMAT with lazy=True | merged 2026-12-16 |
 | [MultiQC/MultiQC](https://github.com/MultiQC/MultiQC) | [#3772](https://github.com/MultiQC/MultiQC/pull/3772) | bug fix | Cutadapt: sum all error bins in JSON trimmed-length histograms | open |
 | [daler/pybedtools](https://github.com/daler/pybedtools) | [#442](https://github.com/daler/pybedtools/pull/442) | bug fix | Fix dropped first intron, 3' UTR, and unsorted UCSC bins in BedTool.introns() | open |
 | [brentp/cyvcf2](https://github.com/brentp/cyvcf2) | [#346](https://github.com/brentp/cyvcf2/pull/346) | bug fix | Validate header FILTER IDs in Variant.FILTER setter (fixes #177) | open |
 | [mdshw5/pyfaidx](https://github.com/mdshw5/pyfaidx) | [#277](https://github.com/mdshw5/pyfaidx/pull/277) | bug fix | Fix reversed slices returning bases with read_ahead | merged 2026-12-02 |
 | [mdshw5/pyfaidx](https://github.com/mdshw5/pyfaidx) | [#278](https://github.com/mdshw5/pyfaidx/pull/278) | bug fix | Fix get_spliced_seq with as_raw=True | merged 2026-12-02 |
-| [brentp/cyvcf2](https://github.com/brentp/cyvcf2) | [#348](https://github.com/brentp/cyvcf2/pull/348) | bug fix | Fix deleted INFO tags and new Flags in memory | open, 1 reply |
-| [brentp/cyvcf2](https://github.com/brentp/cyvcf2) | [#349](https://github.com/brentp/cyvcf2/pull/349) | bug fix | Fix set_index() with a .csi index for a .vcf.gz | open |
+| [brentp/cyvcf2](https://github.com/brentp/cyvcf2) | [#348](https://github.com/brentp/cyvcf2/pull/348) | bug fix | Fix deleted INFO tags and new Flags in memory | open, 2 replies |
+| [brentp/cyvcf2](https://github.com/brentp/cyvcf2) | [#349](https://github.com/brentp/cyvcf2/pull/349) | bug fix | Fix set_index() with a .csi index for a .vcf.gz | merged 2026-12-16 |
 | [MultiQC/MultiQC](https://github.com/MultiQC/MultiQC) | [#3774](https://github.com/MultiQC/MultiQC/pull/3774) | bug fix | Picard RrbsSummaryMetrics: plot the non-CpG converted base count | open |
 | [MultiQC/MultiQC](https://github.com/MultiQC/MultiQC) | [#3775](https://github.com/MultiQC/MultiQC/pull/3775) | bug fix | Bcftools: keep known and novel sets separate with --split-by-ID | open |
 | [MultiQC/MultiQC](https://github.com/MultiQC/MultiQC) | [#3776](https://github.com/MultiQC/MultiQC/pull/3776) | bug fix | STAR: use the exact unmapped read counts when the log has them | open |
@@ -221,7 +221,7 @@ Every pull request I opened on someone else's research code, rendered from the G
 
 ### Physics and astronomy
 
-84 PRs to 14 repositories: 44 merged, 34 open, 6 closed.
+84 PRs to 14 repositories: 44 merged, 30 open, 10 closed.
 
 | Repo | PR | Type | What it does | Status |
 | --- | --- | --- | --- | --- |
@@ -254,10 +254,10 @@ Every pull request I opened on someone else's research code, rendered from the G
 | [joshspeagle/dynesty](https://github.com/joshspeagle/dynesty) | [#531](https://github.com/joshspeagle/dynesty/pull/531) | bug fix | fix strand IDs when merging independent runs | open |
 | [lightkurve/lightkurve](https://github.com/lightkurve/lightkurve) | [#1595](https://github.com/lightkurve/lightkurve/pull/1595) | bug fix | Fixed local FITS time units for reordered columns | open, 1 reply |
 | [lightkurve/lightkurve](https://github.com/lightkurve/lightkurve) | [#1596](https://github.com/lightkurve/lightkurve/pull/1596) | bug fix | Fixed stitching light curves with different time formats | open |
-| [LSSTDESC/CCL](https://github.com/LSSTDESC/CCL) | [#1329](https://github.com/LSSTDESC/CCL/pull/1329) | bug fix | Reject negative neutrino masses | open |
-| [LSSTDESC/CCL](https://github.com/LSSTDESC/CCL) | [#1330](https://github.com/LSSTDESC/CCL/pull/1330) | bug fix | Fix comoving volume in curved cosmologies | open |
-| [LSSTDESC/CCL](https://github.com/LSSTDESC/CCL) | [#1331](https://github.com/LSSTDESC/CCL/pull/1331) | bug fix | Include fc_bar in Duffy08 equality and representation | open |
-| [LSSTDESC/CCL](https://github.com/LSSTDESC/CCL) | [#1332](https://github.com/LSSTDESC/CCL/pull/1332) | bug fix | Fix fourth-profile bias in the two-halo trispectrum | open |
+| [LSSTDESC/CCL](https://github.com/LSSTDESC/CCL) | [#1329](https://github.com/LSSTDESC/CCL/pull/1329) | bug fix | Reject negative neutrino masses | closed |
+| [LSSTDESC/CCL](https://github.com/LSSTDESC/CCL) | [#1330](https://github.com/LSSTDESC/CCL/pull/1330) | bug fix | Fix comoving volume in curved cosmologies | closed |
+| [LSSTDESC/CCL](https://github.com/LSSTDESC/CCL) | [#1331](https://github.com/LSSTDESC/CCL/pull/1331) | bug fix | Include fc_bar in Duffy08 equality and representation | closed |
+| [LSSTDESC/CCL](https://github.com/LSSTDESC/CCL) | [#1332](https://github.com/LSSTDESC/CCL/pull/1332) | bug fix | Fix fourth-profile bias in the two-halo trispectrum | closed |
 | [openmc-dev/openmc](https://github.com/openmc-dev/openmc) | [#4240](https://github.com/openmc-dev/openmc/pull/4240) | bug fix | Reshape each mesh filter along its expanded axes | merged 2026-11-26 |
 | [openmc-dev/openmc](https://github.com/openmc-dev/openmc) | [#4241](https://github.com/openmc-dev/openmc/pull/4241) | bug fix | Read matrix rotations from mesh filters through the C API | merged 2026-11-19 |
 | [openmc-dev/openmc](https://github.com/openmc-dev/openmc) | [#4242](https://github.com/openmc-dev/openmc/pull/4242) | bug fix | Scale shared mesh sources once when setting total strength | merged 2026-11-19 |
@@ -379,7 +379,7 @@ Every pull request I opened on someone else's research code, rendered from the G
 
 ### General tools
 
-25 PRs to 9 repositories: 4 merged, 20 open, 1 closed.
+25 PRs to 9 repositories: 5 merged, 19 open, 1 closed.
 
 | Repo | PR | Type | What it does | Status |
 | --- | --- | --- | --- | --- |
@@ -400,7 +400,7 @@ Every pull request I opened on someone else's research code, rendered from the G
 | [pymc-devs/pymc](https://github.com/pymc-devs/pymc) | [#8646](https://github.com/pymc-devs/pymc/pull/8646) | bug fix | Flatten start_sigma arrays when initializing ADVI | open |
 | [pyro-ppl/numpyro](https://github.com/pyro-ppl/numpyro) | [#2440](https://github.com/pyro-ppl/numpyro/pull/2440) | bug fix | fix(infer): reject scanned sample sites in TraceEnum_ELBO | open, 2 replies |
 | [pyro-ppl/numpyro](https://github.com/pyro-ppl/numpyro) | [#2441](https://github.com/pyro-ppl/numpyro/pull/2441) | bug fix | fix(distributions): keep two-sided TruncatedNormal samples within bounds | open, 2 replies |
-| [pyro-ppl/numpyro](https://github.com/pyro-ppl/numpyro) | [#2442](https://github.com/pyro-ppl/numpyro/pull/2442) | bug fix | fix(infer): preserve PRNG implementations in Predictive | open, 4 replies |
+| [pyro-ppl/numpyro](https://github.com/pyro-ppl/numpyro) | [#2442](https://github.com/pyro-ppl/numpyro/pull/2442) | bug fix | fix(infer): preserve PRNG implementations in Predictive | merged 2026-12-16 |
 | [robocurve/inspect-robots](https://github.com/robocurve/inspect-robots) | [#617](https://github.com/robocurve/inspect-robots/pull/617) | bug fix | Rollouts record a copy of each executed action, so a reused policy buffer can't change scores | open |
 | [robocurve/inspect-robots](https://github.com/robocurve/inspect-robots) | [#618](https://github.com/robocurve/inspect-robots/pull/618) | bug fix | Trial artifacts stay separate for scene IDs that differ only in case | open |
 | [robocurve/inspect-robots](https://github.com/robocurve/inspect-robots) | [#622](https://github.com/robocurve/inspect-robots/pull/622) | speedup | HTML report scans the frame directory once (16x faster, byte-identical) | open |
