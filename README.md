@@ -30,7 +30,7 @@ Minor defects are included in the confirmed counts. Reports preserve the limits 
 Every pull request I opened on someone else's research code, rendered from the GitHub API by `tools/render_prs.py` and refreshed daily. Bug fixes were confirmed by a referee from a different model family, with a test that fails before the fix; speedups were checked for identical outputs. "Replies" counts maintainers' comments and reviews, not bots.
 
 <!-- auto:prs -->
-342 PRs to 83 repositories: 161 merged, 118 open, 63 closed.
+342 PRs to 83 repositories: 162 merged, 115 open, 65 closed.
 
 ### Biology
 
@@ -379,7 +379,7 @@ Every pull request I opened on someone else's research code, rendered from the G
 
 ### General tools
 
-25 PRs to 9 repositories: 5 merged, 16 open, 4 closed.
+25 PRs to 9 repositories: 6 merged, 13 open, 6 closed.
 
 | Repo | PR | Type | What it does | Status |
 | --- | --- | --- | --- | --- |
@@ -392,7 +392,7 @@ Every pull request I opened on someone else's research code, rendered from the G
 | [glm-tools/pyglmnet](https://github.com/glm-tools/pyglmnet) | [#400](https://github.com/glm-tools/pyglmnet/pull/400) | bug fix | FIX: gamma deviance and pseudo-R2 omit the saturated log likelihood | open, 1 reply |
 | [glm-tools/pyglmnet](https://github.com/glm-tools/pyglmnet) | [#401](https://github.com/glm-tools/pyglmnet/pull/401) | bug fix | FIX: simulate_glm(sample=True) for gamma returns exp(mu) instead of gamma samples | merged 2026-11-08 |
 | [lmfit/lmfit-py](https://github.com/lmfit/lmfit-py) | [#1068](https://github.com/lmfit/lmfit-py/pull/1068) | bug fix | FIX: use component prefixes in eval_uncertainty | merged 2026-11-27 |
-| [lmfit/lmfit-py](https://github.com/lmfit/lmfit-py) | [#1069](https://github.com/lmfit/lmfit-py/pull/1069) | bug fix | FIX: handle sequence inputs with nan_policy='omit' | open, 1 reply |
+| [lmfit/lmfit-py](https://github.com/lmfit/lmfit-py) | [#1069](https://github.com/lmfit/lmfit-py/pull/1069) | bug fix | FIX: handle sequence inputs with nan_policy='omit' | closed |
 | [lmfit/lmfit-py](https://github.com/lmfit/lmfit-py) | [#1070](https://github.com/lmfit/lmfit-py/pull/1070) | bug fix | FIX: preserve directories when loading saved models from Paths | merged 2026-12-02 |
 | [pymc-devs/pymc](https://github.com/pymc-devs/pymc) | [#8643](https://github.com/pymc-devs/pymc/pull/8643) | bug fix | Fix MultiTrace slicing counts and negative strides | closed |
 | [pymc-devs/pymc](https://github.com/pymc-devs/pymc) | [#8644](https://github.com/pymc-devs/pymc/pull/8644) | bug fix | Initialize variational groups in their variable order | closed |
@@ -404,8 +404,8 @@ Every pull request I opened on someone else's research code, rendered from the G
 | [robocurve/inspect-robots](https://github.com/robocurve/inspect-robots) | [#617](https://github.com/robocurve/inspect-robots/pull/617) | bug fix | Rollouts record a copy of each executed action, so a reused policy buffer can't change scores | open |
 | [robocurve/inspect-robots](https://github.com/robocurve/inspect-robots) | [#618](https://github.com/robocurve/inspect-robots/pull/618) | bug fix | Trial artifacts stay separate for scene IDs that differ only in case | open |
 | [robocurve/inspect-robots](https://github.com/robocurve/inspect-robots) | [#622](https://github.com/robocurve/inspect-robots/pull/622) | speedup | HTML report scans the frame directory once (16x faster, byte-identical) | open |
-| [sourmash-bio/sourmash](https://github.com/sourmash-bio/sourmash) | [#4031](https://github.com/sourmash-bio/sourmash/pull/4031) | bug fix | Keep the rows of every CSV file in sig ingest --csv | open |
-| [sourmash-bio/sourmash](https://github.com/sourmash-bio/sourmash) | [#4032](https://github.com/sourmash-bio/sourmash/pull/4032) | bug fix | Report sig overlap for num sketches with abundance | open |
+| [sourmash-bio/sourmash](https://github.com/sourmash-bio/sourmash) | [#4031](https://github.com/sourmash-bio/sourmash/pull/4031) | bug fix | Keep the rows of every CSV file in sig ingest --csv | merged 2026-12-20 |
+| [sourmash-bio/sourmash](https://github.com/sourmash-bio/sourmash) | [#4032](https://github.com/sourmash-bio/sourmash/pull/4032) | bug fix | Report sig overlap for num sketches with abundance | closed |
 | [pycompression/xopen](https://github.com/pycompression/xopen) | [#189](https://github.com/pycompression/xopen/pull/189) | bug fix | Flush the caller's file object before starting the compressor | open, 1 reply |
 | [pycompression/xopen](https://github.com/pycompression/xopen) | [#190](https://github.com/pycompression/xopen/pull/190) | bug fix | Read past a short peek when detecting the format of a seekable stream | open, 1 reply |
 <!-- /auto -->
