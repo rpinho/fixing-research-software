@@ -30,11 +30,11 @@ Minor defects are included in the confirmed counts. Reports preserve the limits 
 Every pull request I opened on someone else's research code, rendered from the GitHub API by `tools/render_prs.py` and refreshed daily. Bug fixes were confirmed by a referee from a different model family, with a test that fails before the fix; speedups were checked for identical outputs. "Replies" counts maintainers' comments and reviews, not bots.
 
 <!-- auto:prs -->
-342 PRs to 83 repositories: 166 merged, 111 open, 65 closed.
+342 PRs to 83 repositories: 167 merged, 110 open, 65 closed.
 
 ### Biology
 
-180 PRs to 52 repositories: 94 merged, 61 open, 25 closed.
+180 PRs to 52 repositories: 95 merged, 60 open, 25 closed.
 
 | Repo | PR | Type | What it does | Status |
 | --- | --- | --- | --- | --- |
@@ -212,7 +212,7 @@ Every pull request I opened on someone else's research code, rendered from the G
 | [MultiQC/MultiQC](https://github.com/MultiQC/MultiQC) | [#3781](https://github.com/MultiQC/MultiQC/pull/3781) | bug fix | HISAT2: keep the mate counts in get_module_data for paired-end samples | merged 2026-12-19 |
 | [levitsky/pyteomics](https://github.com/levitsky/pyteomics) | [#250](https://github.com/levitsky/pyteomics/pull/250) | bug fix | Split MGF header fields at the first equals sign | merged 2026-12-03 |
 | [levitsky/pyteomics](https://github.com/levitsky/pyteomics) | [#251](https://github.com/levitsky/pyteomics/pull/251) | bug fix | Write ion annotations with write_ions=True in the NumPy MGF writer | merged 2026-12-16 |
-| [levitsky/pyteomics](https://github.com/levitsky/pyteomics) | [#252](https://github.com/levitsky/pyteomics/pull/252) | bug fix | Use ion_type with composition input in calculate_mass and Composition.mass | open |
+| [levitsky/pyteomics](https://github.com/levitsky/pyteomics) | [#252](https://github.com/levitsky/pyteomics/pull/252) | bug fix | Use ion_type with composition input in calculate_mass and Composition.mass | merged 2026-12-24 |
 | [bioio-devs/bioio](https://github.com/bioio-devs/bioio) | [#244](https://github.com/bioio-devs/bioio/pull/244) | bug fix | bugfix/preserve-array-scene-pixel-sizes | closed |
 | [bioio-devs/bioio](https://github.com/bioio-devs/bioio) | [#245](https://github.com/bioio-devs/bioio/pull/245) | bug fix | bugfix/padded-axis-selections | closed |
 | [mdshw5/pyfaidx](https://github.com/mdshw5/pyfaidx) | [#284](https://github.com/mdshw5/pyfaidx/pull/284) | bug fix | Mask the record selected by the header function | merged 2026-12-04 |
@@ -249,9 +249,9 @@ Every pull request I opened on someone else's research code, rendered from the G
 | [healpy/healpy](https://github.com/healpy/healpy) | [#1152](https://github.com/healpy/healpy/pull/1152) | bug fix | Fix mmax handling in harmonic_ud_grade | open, 1 reply |
 | [healpy/healpy](https://github.com/healpy/healpy) | [#1153](https://github.com/healpy/healpy/pull/1153) | bug fix | Fix string column names in write_map | open, 1 reply |
 | [healpy/healpy](https://github.com/healpy/healpy) | [#1154](https://github.com/healpy/healpy/pull/1154) | bug fix | Fix ud_grade averaging with non-finite pixels | open, 1 reply |
-| [joshspeagle/dynesty](https://github.com/joshspeagle/dynesty) | [#529](https://github.com/joshspeagle/dynesty/pull/529) | bug fix | fix iteration count for stopped merged runs | open, 1 reply |
-| [joshspeagle/dynesty](https://github.com/joshspeagle/dynesty) | [#530](https://github.com/joshspeagle/dynesty/pull/530) | bug fix | fix information for zero reweighting factors | open |
-| [joshspeagle/dynesty](https://github.com/joshspeagle/dynesty) | [#531](https://github.com/joshspeagle/dynesty/pull/531) | bug fix | fix strand IDs when merging independent runs | open |
+| [joshspeagle/dynesty](https://github.com/joshspeagle/dynesty) | [#529](https://github.com/joshspeagle/dynesty/pull/529) | bug fix | fix iteration count for stopped merged runs | open, 2 replies |
+| [joshspeagle/dynesty](https://github.com/joshspeagle/dynesty) | [#530](https://github.com/joshspeagle/dynesty/pull/530) | bug fix | fix information for zero reweighting factors | open, 1 reply |
+| [joshspeagle/dynesty](https://github.com/joshspeagle/dynesty) | [#531](https://github.com/joshspeagle/dynesty/pull/531) | bug fix | fix strand IDs when merging independent runs | open, 1 reply |
 | [lightkurve/lightkurve](https://github.com/lightkurve/lightkurve) | [#1595](https://github.com/lightkurve/lightkurve/pull/1595) | bug fix | Fixed local FITS time units for reordered columns | open, 1 reply |
 | [lightkurve/lightkurve](https://github.com/lightkurve/lightkurve) | [#1596](https://github.com/lightkurve/lightkurve/pull/1596) | bug fix | Fixed stitching light curves with different time formats | open |
 | [LSSTDESC/CCL](https://github.com/LSSTDESC/CCL) | [#1329](https://github.com/LSSTDESC/CCL/pull/1329) | bug fix | Reject negative neutrino masses | closed |
