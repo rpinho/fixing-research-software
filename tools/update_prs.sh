@@ -5,7 +5,7 @@
 # whose ai-biology/tools/update_bio_prs.sh now just runs this).
 set -e -o pipefail
 HERE=${0:A:h:h}; BIO=~/dev/hubs/ai-biology; PHYS=~/dev/hubs/ai-physics
-GH=/Users/ricardo/dev/.bin/gh; export GITHUB_TOKEN=$($GH auth token)
+GH="${GH:-$(command -v gh)}"; export GITHUB_TOKEN=$($GH auth token)
 push() {  # repo-dir github-name files...
   local d=$1 name=$2; shift 2
   cd $d
