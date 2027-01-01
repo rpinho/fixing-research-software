@@ -30,7 +30,7 @@ Minor defects are included in the confirmed counts. Reports preserve the limits 
 Every pull request I opened on someone else's research code, rendered from the GitHub API by `tools/render_prs.py` and refreshed daily. Bug fixes were confirmed by a referee from a different model family, with a test that fails before the fix; speedups were checked for identical outputs. "Replies" counts maintainers' comments and reviews, not bots.
 
 <!-- auto:prs -->
-342 PRs to 83 repositories: 168 merged, 108 open, 66 closed.
+342 PRs to 83 repositories: 168 merged, 107 open, 67 closed.
 
 ### Biology
 
@@ -379,7 +379,7 @@ Every pull request I opened on someone else's research code, rendered from the G
 
 ### General tools
 
-25 PRs to 9 repositories: 6 merged, 13 open, 6 closed.
+25 PRs to 9 repositories: 6 merged, 12 open, 7 closed.
 
 | Repo | PR | Type | What it does | Status |
 | --- | --- | --- | --- | --- |
@@ -399,7 +399,7 @@ Every pull request I opened on someone else's research code, rendered from the G
 | [pymc-devs/pymc](https://github.com/pymc-devs/pymc) | [#8645](https://github.com/pymc-devs/pymc/pull/8645) | bug fix | Preserve dimension names in ZarrTrace without coordinate labels | closed |
 | [pymc-devs/pymc](https://github.com/pymc-devs/pymc) | [#8646](https://github.com/pymc-devs/pymc/pull/8646) | bug fix | Flatten start_sigma arrays when initializing ADVI | closed |
 | [pyro-ppl/numpyro](https://github.com/pyro-ppl/numpyro) | [#2440](https://github.com/pyro-ppl/numpyro/pull/2440) | bug fix | fix(infer): reject scanned sample sites in TraceEnum_ELBO | open, 2 replies |
-| [pyro-ppl/numpyro](https://github.com/pyro-ppl/numpyro) | [#2441](https://github.com/pyro-ppl/numpyro/pull/2441) | bug fix | fix(distributions): keep two-sided TruncatedNormal samples within bounds | open, 2 replies |
+| [pyro-ppl/numpyro](https://github.com/pyro-ppl/numpyro) | [#2441](https://github.com/pyro-ppl/numpyro/pull/2441) | bug fix | fix(distributions): keep two-sided TruncatedNormal samples within bounds | closed |
 | [pyro-ppl/numpyro](https://github.com/pyro-ppl/numpyro) | [#2442](https://github.com/pyro-ppl/numpyro/pull/2442) | bug fix | fix(infer): preserve PRNG implementations in Predictive | merged 2026-12-16 |
 | [robocurve/inspect-robots](https://github.com/robocurve/inspect-robots) | [#617](https://github.com/robocurve/inspect-robots/pull/617) | bug fix | Rollouts record a copy of each executed action, so a reused policy buffer can't change scores | open |
 | [robocurve/inspect-robots](https://github.com/robocurve/inspect-robots) | [#618](https://github.com/robocurve/inspect-robots/pull/618) | bug fix | Trial artifacts stay separate for scene IDs that differ only in case | open |
